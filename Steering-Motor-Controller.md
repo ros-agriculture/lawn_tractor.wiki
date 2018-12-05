@@ -3,14 +3,14 @@ Cytron 30A Bi-directional DC Motor Driver
 ### Wiring Diagram
 
 ![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron%20wiring.png?raw=true)
-### Arduino code
+### Teensy 3.2 code
 ```
 int DIRPin = 14; 
 int PWMPin = 20;
 
 void setup() {  
 
-    pinMode(DIRPin, OUTPUT);  // Set digital pin 2 as an output.
+    pinMode(DIRPin, OUTPUT);  // Set digital pin 14 as an output.
 }
 
 void loop() {
