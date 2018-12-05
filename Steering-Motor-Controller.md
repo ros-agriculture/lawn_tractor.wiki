@@ -1,5 +1,5 @@
 Cytron 30A Bi-directional DC Motor Driver
-
+![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron.png?raw=true)
 ### Wiring Diagram
 
 ![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron%20wiring.png?raw=true)
