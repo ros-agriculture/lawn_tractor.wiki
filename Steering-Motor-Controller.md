@@ -1,0 +1,25 @@
+### Wiring Diagram
+
+
+### Arduino code
+```
+int DIRPin = 14; 
+int PWMPin = 20;
+
+void setup() {  
+
+    pinMode(DIRPin, OUTPUT);  // Set digital pin 2 as an output.
+}
+
+void loop() {
+    digitalWrite(DIRPin, HIGH);  // Set the rotation direction.
+    analogWrite(PWMPin, 50);   // Turn the motor on at half speed for one second.
+    delay(1000);  
+    analogWrite(PWMPin, 0);      // Turn the motor off for one second.  
+    delay(1000); 
+    digitalWrite(DIRPin, LOW);  // Reverse the rotation direction.
+    analogWrite(PWMPin, 50);   // Turn the motor on at half speed for one second.
+    delay(1000);  
+    analogWrite(PWMPin, 0);   // Turn the motor off for one second. 
+    delay(1000); 
+}```
