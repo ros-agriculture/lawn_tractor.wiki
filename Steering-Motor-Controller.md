@@ -1,6 +1,6 @@
 ### Wiring Diagram
 
-
+![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron%20wiring.png?raw=true)
 ### Arduino code
 ```
 int DIRPin = 14; 
