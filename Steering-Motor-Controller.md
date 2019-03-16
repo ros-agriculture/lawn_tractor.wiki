@@ -34,15 +34,21 @@ void loop() {
 ![](http://rosagriculture.org/media/steer%20sensor%20wiring.png)
 
 ### Teensy 3.2 code
+[Teensy Tutorial](https://www.pjrc.com/teensy/tutorial4.html)
 ```
-int SteerSensor = ;
-
-void setup() {  
-
-    pinMode(SteerSensor, INPUT);  // Set analog pin as an output.
+void setup()
+{                
+  Serial.begin(38400);
 }
 
-void loop() {
+int val;
+
+void loop()                     
+{
+  val = analogRead(0);
+  Serial.print("analog 0 is: ");
+  Serial.println(val);
+  delay(250);
 }
 ```
 
