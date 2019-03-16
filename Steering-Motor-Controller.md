@@ -31,7 +31,7 @@ void loop() {
 ![](http://rosagriculture.org/media/steer%20sensor.jpg)
 
 ### Wiring Diagram
-![](http://rosagriculture.org/media/steer%20sensor%20wiring.png)
+
 
 ### Teensy 3.2 code
 [Teensy Analog Tutorial](https://www.pjrc.com/teensy/tutorial4.html)
