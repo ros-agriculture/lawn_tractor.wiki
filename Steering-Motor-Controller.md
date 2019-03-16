@@ -45,7 +45,7 @@ int val;
 
 void loop()                     
 {
-  val = analogRead(20);
+  val = analogRead(21);
   Serial.print("analog 0 is: ");
   Serial.println(val);
   delay(250);
