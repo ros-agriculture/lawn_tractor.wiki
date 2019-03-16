@@ -25,3 +25,19 @@ void loop() {
     analogWrite(PWMPin, 0);   // Turn the motor off for one second. 
     delay(1000); 
 }```
+
+### Steer angle sensor
+
+### Teensy 3.2 code
+```
+int SteerSensor = ;
+
+void setup() {  
+
+    pinMode(SteerSensor, INPUT);  // Set analog pin as an output.
+}
+
+void loop() {
+}
+```
+
