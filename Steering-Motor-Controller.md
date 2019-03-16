@@ -24,9 +24,14 @@ void loop() {
     delay(1000);  
     analogWrite(PWMPin, 0);   // Turn the motor off for one second. 
     delay(1000); 
-}```
+}
+```
 
-### Steer angle sensor
+## Steer angle sensor
+![](http://rosagriculture.org/media/steer%20sensor.jpg)
+
+### Wiring Diagram
+![](http://rosagriculture.org/media/steer%20sensor%20wiring.png)
 
 ### Teensy 3.2 code
 ```
