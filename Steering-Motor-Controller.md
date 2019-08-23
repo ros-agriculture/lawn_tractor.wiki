@@ -2,7 +2,7 @@ Cytron 30A Bi-directional DC Motor Driver
 ![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron.png?raw=true)<br />
 https://www.cytron.io/c-motor-driver/p-30amp-5v-30v-dc-motor-driver?src=category.discovery
 Electric Power Steering
-![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/eps.png?raw=true)
+![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/image/eps.png?raw=true)
 ### Wiring Diagram
 
 ![](https://github.com/ros-agriculture/ros-agriculture.github.io/blob/master/media/cytron%20wiring.png?raw=true)
