@@ -1,7 +1,7 @@
 This is a listing of relevant links for ROS Agriculture:
 * ZOOM: http://meet.ros-a.org
 * Zoom invite link: https://us02web.zoom.us/j/143104309
-* SLACK: rosagriculture.slack.com
+* SLACK: https://rosagriculture.slack.com
 * Past meetings https://www.youtube.com/playlist?list=PL1VB67GrqH6ymN_j6jlbVwAkCouLbMc_d) 
 * Here is a talk about the ROS-A community given at a recent Gathering for Open Agricultural Technology meeting. - https://www.youtube.com/watch?v=Enxsp3ArX7g&feature=youtu.be&t=202
 * Lawnmower Project: https://youtu.be/MUbRY6LcDrI
