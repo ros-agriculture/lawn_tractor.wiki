@@ -1,8 +1,14 @@
-Welcome to the ros_lawn_tractor wiki!
+Welcome to the ros_lawn_tractor wiki! We are very happy that you are here and we hope that you will join our community. The main objective of this wiki is to organize the information that we have been collecting in a group and individual way and that it is useful to apply to your project.
 
-Here you will find information on the following topics.
+In order to sort the topics a little, we have made a brief content index.
 
-Lawn Tractor Robot
-Lawn Tractor Simulator
-Lawn Tractor Slack channel content repository
-ROS General
+* [**ROS-A.**](0_ROS-A/0_ROS-A_About.md) Issues involving ROS-A as organization and movement.
+* [**Lawn Tractor Simulator.**](10_Lawn Tractor SIM/0_Lawn_Tractor_Simulator_About.md) Topics involving the Lawntractor project at RVIZ. Installation and use of the different tools.
+* **Lawn Tractor Robot.** Topics that involve the implementation of the Lawntractor project physically, that is, the construction of the robot, its use and the application of different tools.
+* **ROS, other software and various documents..** Here are documents on tools applicable to ROS regardless of the project and issues independent of the project.
+* **Lawn Tractor Slack channel content repository.** Here is saved the files corresponding to the backup of the ROS-A slack channel.
+
+#### Recommendations.
+Many of the things that you are going to do or trigger can be dangerous for others as well as for you, for this we recommend that you take the corresponding security measures and read the ethical presets that concern the project and its parts.
+
+Also the order in which the links are displayed in the document is not random. We strongly recommend that you read the safety recommendations and familiarize yourself with the simulator initially before embarking on building the robot in physical form.
