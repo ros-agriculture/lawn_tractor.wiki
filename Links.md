@@ -10,4 +10,4 @@ This is a listing of relevant links for ROS Agriculture:
 * GitHub https://github.com/ros-agriculture
 * https://github.com/ros-agriculture/lawn_tractor/wiki (this)
 * https://index.ros.org ROS2-oriented wiki
-* Google Docs https://drive.google.com/drive/u/0/folders/19LhkZiNeAoyKZX2OiOa8pUr3p2K_fKfV (request access from Matt)
+* ROS-A Slack Google Docs https://drive.google.com/drive/u/0/folders/19LhkZiNeAoyKZX2OiOa8pUr3p2K_fKfV (request access from Matt)
