@@ -149,6 +149,7 @@ You have now installed ROS.  If you want to check to see how the variable names 
 
 ### Step 3:
 Create a ROS Workspace Using Catkin:
+
         $ cd
 
         $ source /opt/ros/kinetic/setup.bash
@@ -163,16 +164,20 @@ If all goes well you should see this:
 
 
 ### Step 4:
-$ source devel/setup.bash
-$ echo $ROS_PACKAGE_PATH      #This command is to check To make sure your workspace is properly overlayed by the setup script.  The output should look like:
 
+                $ source devel/setup.bash
 
+                $ echo $ROS_PACKAGE_PATH      #This command is to check To make sure your workspace is properly overlayed by the setup script.
+                
+The output should look like:
 
-Enter $ roscd     # It should to take you to: ubuntu@ubuntu-HP-ProBook-655-G3:~/catkin_ws/devel$
+                $ roscd     # It should to take you to: ubuntu@ubuntu-HP-ProBook-655-G3:~/catkin_ws/devel$
 
 To avoid having to run $ source ~/catkin_ws/devel/setup.bash whenever you open a new terminal you have to add the aforementioned line in the very end of your ~/.bashrc file.
 
-Use the nano editor to change .bashrc.  Enter $ nano ~/.bashrc 
+Use the nano editor to change .bashrc.  Enter 
+
+                $ nano ~/.bashrc 
 
 Use the down arrow and go to the bottom of the file.  It should look like this:
 
@@ -185,7 +190,7 @@ For Azure virtual server: /home/laj0xsp/catkin_ws/devel/setup.bash
 It should now look like this:  {or replace “ubuntu” with your userid}
 
 
-Then Ctrl+o; enter; to write the updated file; Ctrl+x to exit
+Then "Ctrl+o"; enter; to write the updated file; Ctrl+x to exit
 
 Ctrl+Alt+T to open a new window.  In that new window enter $ roscd
 The results should be:
