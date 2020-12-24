@@ -2,11 +2,18 @@ Most of this document is developed based on the notes that community members wer
 The documents are not finalized and surely you will find errors or have doubts, so we invite you to ask for help through the channels detailed at the bottom of the page.
 
 
-[Step 1](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 2](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 3](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 4](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 5](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 6](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 7](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
-[Step 71](Lawn Tractor Robot/assembly process/1_Lawn_Tractor_Robot_Step1.md)
+[Step 1](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_1)
+
+[Step 2](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_2)
+
+[Step 3](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_3)
+
+[Step 4](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_4)
+
+[Step 5](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_5)
+
+[Step 6](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_6)
+
+[Step 7](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_71)
+
+[Step 71](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_72)
