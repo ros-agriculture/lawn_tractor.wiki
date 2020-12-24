@@ -4,16 +4,18 @@ The documents are not finalized and surely you will find errors or have doubts, 
 
 [Step 1](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_1)
 
-[Step 2](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_2)
+[Step 2](https://github.com/ros-agriculture/lawn_tractor/wiki/2_Lawn_Tractor_Robot_Step_2)
 
-[Step 3](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_3)
+[Step 3](https://github.com/ros-agriculture/lawn_tractor/wiki/3_Lawn_Tractor_Robot_Step_3)
 
-[Step 4](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_4)
+[Step 4](https://github.com/ros-agriculture/lawn_tractor/wiki/4_Lawn_Tractor_Robot_Step_4)
 
-[Step 5](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_5)
+[Step 5](https://github.com/ros-agriculture/lawn_tractor/wiki/5_Lawn_Tractor_Robot_Step_5)
 
-[Step 6](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_6)
+[Step 6](https://github.com/ros-agriculture/lawn_tractor/wiki/6_Lawn_Tractor_Robot_Step_6)
 
-[Step 7](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_71)
+[Step 7](https://github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_70) and [step 7 files](https://www.github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_70.zip)
 
-[Step 71](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_72)
+[Step 7.1](https://github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_71)
+
+[Step 7.2](https://github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_72)
