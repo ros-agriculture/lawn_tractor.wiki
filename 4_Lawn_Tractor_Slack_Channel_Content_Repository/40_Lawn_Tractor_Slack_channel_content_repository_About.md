@@ -1,6 +1,6 @@
 
 Slack archives
-* PDF of [Slack Archive July 13, 2018 to October 1, 2019](https://drive.google.com/file/d/1TlmFjnAW3rOauD5KFUjVvgQZt4SNhaVM/view?usp=sharing)
+* PDF of [Slack Archive July 13, 2018 to October 1, 2019](https://drive.google.com/file/d/1-dni530vV81rz3dXKAwgGxoHmglwTqbf/view?usp=sharing)  Edit: Now with images and video links!
 * [ROS Agriculture Slack General Channel 7/15/2019 to 12/24/2020](https://github.com/ros-agriculture/lawn_tractor/wiki/40_ROS-A-Slack-General-Channel-7-15-2019-to-12-24-2020)
 
 Possible solution for image retention is to use PDFs (although maybe not conducive to editing down to Wiki topics):
