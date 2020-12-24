@@ -1,3 +1,1 @@
-![]( https://raw.githubusercontent.com/ros-agriculture/ros-agriculture.github.io/master/media/wiring%20start.jpg)
-Hardware Components:
-
+The lawntractor project was born as an initiative to implement ROS and test this and other concepts in a platform that was abundant, available everywhere and technically and visually familiar to farmers.
