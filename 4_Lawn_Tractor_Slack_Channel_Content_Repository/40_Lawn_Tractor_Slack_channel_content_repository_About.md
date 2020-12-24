@@ -12,7 +12,7 @@ PDFs of ROS Agriculture channels for July 15, 2020 to December 24, 2020:
 
 Image issue:  There doesn't seem to be a working mechanism for including non-Github images using the GitHub Wiki?
 
-Github image test:  ![lawn_tractor.png](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
-
 Non-GitHub image test:  ![electrical.png](https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png) of https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png
+
+Github image test:  ![lawn_tractor.png](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
 
