@@ -8,3 +8,11 @@ Image issue:  There doesn't seem to be a working mechanism for including non-Git
 Github image test:  ![lawn_tractor.png](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
 
 Non-GitHub image test:  ![electrical.png](https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png) of https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png
+
+Possible solution for image retention is to use PDFs (although maybe not conducive to editing down to Wiki topics):
+PDFs of ROS Agriculture channels for July 15, 2020 to December 24, 2020:
+* [General Channel](https://drive.google.com/file/d/1P8oVLCMniYG6Ms3RnyaaiXjCbve5oL-m/view?usp=sharing)
+* [Lawnmower Channel](https://drive.google.com/file/d/1VA5-po1AgeYVX7K6aATqADh3gQ82CVKH/view?usp=sharing)
+* [Random Channel](https://drive.google.com/file/d/1mUjDmAytnXGDRGWdt6xWk6-VGZUj09pJ/view?usp=sharing)
+* [ROS Channel](https://drive.google.com/file/d/1mUjDmAytnXGDRGWdt6xWk6-VGZUj09pJ/view?usp=sharing)
+
