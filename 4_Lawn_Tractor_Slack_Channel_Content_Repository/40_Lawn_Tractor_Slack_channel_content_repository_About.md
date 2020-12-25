@@ -14,5 +14,6 @@ Image issue:  There doesn't seem to be a working mechanism for including non-Git
 
 Non-GitHub image test:  ![electrical.png](https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png) of https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png
 
-Github image test:  ![lawn_tractor.png](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
+Github image test:  ![lawn_tractor](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
 
+Github image test Juan:  ![lawn_tractor](https://raw.githubusercontent.com/ros-agriculture/lawn_tractor/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
