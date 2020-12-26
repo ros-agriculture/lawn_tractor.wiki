@@ -3,15 +3,15 @@ This is a list of the goods and tools that are needed to carry out the work with
 - [x] One human, preferably two.
 
 - [x] One Poulan Pro Motor B&s 19.5hp 46
-    [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-791684400-tractor-corta-cesped-poulan-pro-motor-bs-195hp-46-ultimos-_JM)
-    ![Tractor](/99_Media/images/assets/Products/tractor0.jpeg)
 
--   [x] Dirección Cremallera Toyota Etios. ![Dirección](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Direccion1.jpg)
+    ![Tractor](/wiki/99_Media/images/assets/Products/tractor0.jpeg)
+    ![Tractor](/99_Media/images/assets/Products/tractor1.jpeg)
+    ![Tractor](/99_Media/images/assets/Products/tractor2.jpeg)
 
--   [x] Placa Cytron. ![Cytron](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/3.jpeg)
--   [x] Corta corriente. ![Corta corriente](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1a.jpeg)
-
--   [x] Fusiblera. ![Fusiblera](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/2.jpg)
+-   [x] Dirección Cremallera Toyota Etios. ![Dirección](/99_Media/images/assets/Products/Direccion1.jpg)
+-   [x] Placa Cytron. ![Cytron](/99_Media/images/assets/Products/Productos/3.jpeg)
+-   [x] Corta corriente. ![Corta corriente](/99_Media/images/assets/Products/1a.jpeg)
+-   [x] Fusiblera. ![Fusiblera](/99_Media/images/assets/Products/2.jpg)
 
 -   [x] Brazo Actuador. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4.jpg)
 
