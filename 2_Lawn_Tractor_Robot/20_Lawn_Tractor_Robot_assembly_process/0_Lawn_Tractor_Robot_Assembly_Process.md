@@ -1,5 +1,11 @@
-Most of this document is developed based on the notes that community members were taking while they carried out their own installation processes. The order was the one that was handled within the list of steps put in the spreadsheet that was in the legendary Slack backup file of ROS-A in google drive.
-The documents are not finalized and surely you will find errors or have doubts, so we invite you to ask for help through the channels detailed at the bottom of the page.
+Most of this document is developed based on the notes that community members were taking while they carried out their own installation processes and a common root origin in Matt's agbot 2019 robot... The order was the one that was handled within the list of steps put in the spreadsheet that was in the legendary Slack backup file of ROS-A in google drive.
+Because as makers we value your time and will, we recommend that you read the documentation in order and understand that this documentation is far from being finalized and surely you will find errors or have doubts, so we invite you to ask for help through the channels detailed at the bottom of the page.
+
+
+
+[Basic understandings](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Basic_Understandings)
+
+[Basic supplies](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Basic_Supplies)
 
 
 [Step 1](https://github.com/ros-agriculture/lawn_tractor/wiki/1_Lawn_Tractor_Robot_Step_1)

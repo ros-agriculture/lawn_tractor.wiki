@@ -1,7 +1,8 @@
-Esta es un lista de los materiales y herramientas fisicas que hacen falta para llevar adelante el trabajo con sus correspondientes enlaces para comprar en mercado libre en el caso de que existiera en este.
+This is a list of the goods and tools that are needed to carry out the work with their corresponding links to buy them.
 
--   [x] Dos seres humanos. ![Dos seres humanos.](<>)
--   [x] Tractor Corta Cesped Poulan Pro Motor B&s 19.5hp 46
+- [x] One human, preferably two.
+
+- [x] One Poulan Pro Motor B&s 19.5hp 46
     [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-791684400-tractor-corta-cesped-poulan-pro-motor-bs-195hp-46-ultimos-_JM)
     ![Tractor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Tractor1.jpg)
 
