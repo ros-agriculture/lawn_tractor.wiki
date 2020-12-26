@@ -1,4 +1,4 @@
-### Requisitos.
+### Basic Understandings
 
 Todo se puede aprender con paciencia y dedicacion. El proposito de este proyecto es bajar tanto el nivel de todo que se pueda hacer como una forma de ganar las habilidades necesarias. Un ejercicio de aprendizaje. Pero como para "orientar", a continuacion detallamos una lista de las habilidades a utilizar durante este proceso y un monton de videos buenos y pedorros para obtenerlas.
 
