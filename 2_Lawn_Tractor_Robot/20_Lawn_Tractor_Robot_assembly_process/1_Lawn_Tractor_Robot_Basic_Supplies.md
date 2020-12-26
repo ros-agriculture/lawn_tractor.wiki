@@ -5,8 +5,8 @@ This is a list of the goods and tools that are needed to carry out the work with
 - [x] One Poulan Pro Motor B&s 19.5hp 46
 
     ![Tractor](99_Media/images/assets/Products/tractor0.jpeg)
-    ![Tractor](99_Media/images/assets/Products/tractor1.jpeg)
-    ![Tractor](99_Media/images/assets/Products/tractor2.jpeg)
+    ![Tractor](99_Media/images/assets/Products/tractor1.jpg)
+    ![Tractor](99_Media/images/assets/Products/tractor2.jpg)
 99_Media/images/assets/Products/tractor0.jpeg
 -   [x] Dirección Cremallera Toyota Etios. ![Dirección](99_Media/images/assets/Products/Direccion1.jpg)
 -   [x] Placa Cytron. ![Cytron](/99_Media/images/assets/Products/Productos/3.jpeg)
