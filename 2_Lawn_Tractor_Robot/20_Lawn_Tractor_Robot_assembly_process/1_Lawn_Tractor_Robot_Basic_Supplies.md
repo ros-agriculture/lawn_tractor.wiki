@@ -4,7 +4,7 @@ This is a list of the goods and tools that are needed to carry out the work with
 
 - [x] One Poulan Pro Motor B&s 19.5hp 46
     [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-791684400-tractor-corta-cesped-poulan-pro-motor-bs-195hp-46-ultimos-_JM)
-    ![Tractor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Tractor1.jpg)
+    ![Tractor](/99_Media/images/assets/Products/tractor0.jpeg)
 
 -   [x] Dirección Cremallera Toyota Etios. ![Dirección](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Direccion1.jpg)
 
