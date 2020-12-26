@@ -1,81 +1,184 @@
 This is a list of the goods and tools that are needed to carry out the work with their corresponding links to buy them.
 
-- [x] One human, preferably two.
+- [x] One human, preferably two or more.
+
+
 
 - [x] One Poulan Pro Motor B&s 19.5hp 46
 
     ![Tractor](99_Media/images/assets/Products/tractor0.jpeg)
+
     ![Tractor](99_Media/images/assets/Products/tractor1.jpg)
+
     ![Tractor](99_Media/images/assets/Products/tractor2.jpg)
-99_Media/images/assets/Products/tractor0.jpeg
--   [x] Dirección Cremallera Toyota Etios. ![Dirección](99_Media/images/assets/Products/Direccion1.jpg)
--   [x] Placa Cytron. ![Cytron](/99_Media/images/assets/Products/Productos/3.jpeg)
--   [x] Corta corriente. ![Corta corriente](/99_Media/images/assets/Products/1a.jpeg)
--   [x] Fusiblera. ![Fusiblera](/99_Media/images/assets/Products/2.jpg)
 
--   [x] Brazo Actuador. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4.jpg)
+-   [x] Dirección Cremallera Toyota Etios.
 
--   [x] Sensor Velocidad. ![Sensor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
+    ![Dirección](99_Media/images/assets/Products/Direccion1.jpg)
 
--   [x] StepDown 1. ![StepDown](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
+-   [x] Placa Cytron.
 
--   [x] StepDown 2 (FALTA USB). ![StepDown](<>)
+    ![Cytron](99_Media/images/assets/Products/Productos/3.jpeg)
 
--   [x] StepDown 3. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/7.jpg)
+-   [x] Corta corriente.
 
--   [x] Control. ![Control](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Control.jpg)
+    ![Corta corriente](99_Media/images/assets/Products/1a.jpeg)
 
--   [x] estop. ![estop](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Corte.jpg)
+-   [x] Fusiblera.
 
--   [x] Tensy 3.2 (1). ![Tensy](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Tensy.jpg)
+    ![Fusiblera](99_Media/images/assets/Products/2.jpg)
 
--   [x] Potenciometro (1). ![Potenciometro](<>)
--   [x] Engranaje 30 dientes. ![Engranaje 30 dientes](<>)
--   [x] Cable. ![Cable](<>)
--   [x] Cinta. ![Cinta](<>)
--   [x] Soldadora. ![Cable](<>)
--   [x] Estaño. ![Cable](<>)
+-   [x] Brazo Actuador.
+
+    ![Algo](99_Media/images/assets/Products/4.jpg)
+
+-   [x] Sensor Velocidad.
+
+    ![Sensor](99_Media/images/assets/Products/5.jpeg)
+
+-   [x] StepDown 1.
+
+    ![StepDown](99_Media/images/assets/Products/6a.jpeg)
+
+-   [x] StepDown 2 (FALTA USB).
+
+    ![StepDown](<>)
+
+-   [x] StepDown 3.
+
+    ![Algo](99_Media/images/assets/Products/Productos/7.jpg)
+
+-   [x] Control.
+
+    ![Control](99_Media/images/assets/Products/Control.jpg)
+
+-   [x] estop.
+
+    ![estop](99_Media/images/assets/Products/Corte.jpg)
+
+-   [x] Tensy 3.2 (1).
+
+    ![Tensy](99_Media/images/assets/Products/Tensy.jpg)
+
+-   [x] Potenciometro (1).
+
+    ![Potenciometro](<>)
+
+-   [x] Engranaje 30 dientes. !
+
+    [Engranaje 30 dientes](<>)
+-   [x] Cable.
+
+    ![Cable](<>)
+-   [x] Cinta.
+
+    ![Cinta](<>)
+
+-   [x] Soldadora.
+
+    ![Cable](<>)
+
+-   [x] Estaño.
+
+    ![Cable](<>)
+
 -   [x] Cajas para guardar la electrónica (3). ![Cajas](<>)
--   [x] Sensor reversa. ![Cable](<>)
--   [x] Diodos. ![Diodos](<>)
--   [x] Destornillador paleta mediano. ![Cable](<>)
--   [x] Destornillador phillips mediano. ![Cable](<>)
--   [x] Destornillador paleta pequeño. ![Cable](<>)
--   [x] destornillador phillips pequeño. ![Cable](<>)
--   [x] Martillo. ![Cable](<>)
+
+-   [x] Sensor reversa.
+
+    ![Cable](<>)
+
+-   [x] Diodos.
+
+    ![Diodos](<>)
+
+-   [x] Destornillador paleta mediano.
+
+    ![Cable](<>)
+
+-   [x] Destornillador phillips mediano.
+
+    ![Cable](<>)
+
+-   [x] Destornillador paleta pequeño.
+
+    ![Cable](<>)
+
+-   [x] destornillador phillips pequeño.
+
+    ![Cable](<>)
+
+-   [x] Martillo.
+
+    ![Cable](<>)
 -   [x] Llave francesa. ![Cable](<>)
+
 -   [x] Pinza corta cables. ![Cable](<>)
+
 -   [x] Pinza pico de loro. ![Cable](<>)
+
 -   [x] Amoladora. ![Cable](<>)
+
 -   [x] Disco de corte. ![Disco de corte.](<>)
+
 -   [x] Agujereadora. ![Cable](<>)
+
 -   [x] Mecha. ![Mecha](<>)
+
 -   [x] Tornillos. ![Cable](<>)
+
 -   [x] Arandelas. ![Cable](<>)
+
 -   [x] Tuercas blocantes. ![Cable](<>)
+
 -   [x] Varilla roscada de x. ![Varilla roscada.](<>)
+
 -   [x] Varilla roscada de x. ![Varilla roscada.](<>)
+
 -   [x] Piski Duo Evaluation KIT. ![Piski Duo Evaluation KIT.](<>)
+
 -   [x] Trípode (compatible Nikon). ![Trípode.](<>)
+
 -   [x] Bateria 12v de gel. ![Bateria 12v de gel.](<>)
+
 -   [x] Cargador de Bateria. ![Cargador de Bateria.](<>)
+
 -   [x] Precintos pequeños. ![Precintos pequeños.](<>)
+
 -   [x] Precintos grandes. ![Precintos grandes.](<>)
+
 -   [x] Lima. ![Lima.](<>)
+
 -   [x] Multímetro. ![Multímetro.](<>)
+
 -   [x] Cuchillo. ![Cuchillo.](<>)
+
 -   [x] Pinza Grimpeadora. ![Pinza Grimpeadora.](<>)
+
 -   [x] Matafuegos. ![Matafuegos.](<>)
+
 -   [x] Raspberry Pi 3b. ![Raspberry Pi 3b.](<>)
+
 -   [x] Cable Micro USB (2). ![Cable Micro USB.](<>)
+
 -   [x] Tarjeta MicroSD Clase 10 de 32 GB. ![MicroSD.](<>)
+
 -   [x] Cable LAN (2). ![Cable LAN.](<>)
+
 -   [x] [Modulo Relay rele de 8 canales con entrada TTL.](https://www.todomicro.com.ar/arduino/343-modulo-relay-rele-de-8-canales-con-entrada-ttl.html?gclid=Cj0KCQjw2K3rBRDiARIsAOFSW_5N2K0X5L8mf3gycOG5THODpTxv0K7IiOOMLqtr-pyNqEmrOlhy5yEaAlM6EALw_wcB) ![Modulo Relay.](<>)
+
 -   [x] [Tacos / Caballetes](https://articulo.mercadolibre.com.ar/MLA-759446631-par-caballete-tripode-plegable-reforzado-auto-camioneta-2-ton-iael-cr-011-_JM?quantity=1#position=18&type=item&tracking_id=f7cd58c3-af5d-40ba-97e6-6c3e8807c58c) ![Tacos.](<>) o [banco de trabajo.](https://articulo.mercadolibre.com.ar/MLA-703632909-elevador-de-moto-450kg-lusqtoff-lq01108-_JM#reco_item_pos=4&reco_backend=machinalis-v2p&reco_backend_type=low_level&reco_client=vip-v2p&reco_id=2dbe02b2-8a94-4b4d-b748-426eae1cd010) ![Banco de trabajo.](<>)
+
 -   [x] [Protoboard.](https://articulo.mercadolibre.com.ar/MLA-765126070-kit-base-experim-proto-400-pts-para-raspberry-pi-2-3-emakers-_JM?quantity=1#position=1&type=item&tracking_id=27e5c41d-28db-4950-89de-bec9daa10fef). ![Protoboard.](<>)
+
 -   [x] [Placa De Cobre Islas Perforadas 10x5cm Diseño De Circuitos](https://articulo.mercadolibre.com.ar/MLA-606431683-placa-de-cobre-islas-perforadas-10x5cm-diseno-de-circuitos-_JM?quantity=1#reco_item_pos=0&reco_backend=machinalis-seller-items&reco_backend_type=low_level&reco_client=vip-seller_items-above&reco_id=61df12ca-3a59-49b1-9288-5be403e9ad05). ![Placa.](<>)
+
 -   [x] . ![.](<>)
+
 -   [x] . ![.](<>)
+
 -   [x] . ![.](<>)
+
 -   [x] . ![.](<>)
+
 -   [x] . ![.](<>)
