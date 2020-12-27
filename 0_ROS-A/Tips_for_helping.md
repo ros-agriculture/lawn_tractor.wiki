@@ -29,3 +29,5 @@ The images are saved in the following repository folder.
 and to use them we call them as follows
 
     ![citron](99_Media/images/assets/Products/3.jpeg)
+
+![citron](99_Media/images/assets/Products/3.jpeg)
