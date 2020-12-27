@@ -25,3 +25,7 @@ Because as makers we value your time and will, we recommend that you read the do
 [Step 7.1](https://github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_71)
 
 [Step 7.2](https://github.com/ros-agriculture/lawn_tractor/wiki/7_Lawn_Tractor_Robot_Step_72)
+
+
+### Acknowledgement
+Much of the material that was used as a basis was the notes taken by @jones2126 and others in their process to build their own versions of the ROS-A Lawn Tractor Robot..
