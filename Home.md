@@ -14,4 +14,4 @@ Many of the things that you are going to do or trigger can be dangerous for othe
 
 #### About this wiki
 Although we find it advantageous to be able to unify the repository with the wiki, the limitations of this technology within the github platform are known. We recommend that you use the page's search engine when you have any questions, because it is possible that the content you are looking for is lost or with a broken link.
-Also if you want to contribute to this wiki, here are [some tips](/0_ROS-A/Tips_for_helping.md) on how to do it.
+Also if you want to contribute to this wiki, here are [some tips](https://github.com/ros-agriculture/lawn_tractor/wiki/Tips_for_helping) on how to do it.
