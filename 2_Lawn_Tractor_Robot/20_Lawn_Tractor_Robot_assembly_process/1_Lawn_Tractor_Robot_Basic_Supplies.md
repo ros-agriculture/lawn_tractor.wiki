@@ -2,7 +2,7 @@ This is a list of the goods and tools that are needed to carry out the work with
 
 - [x] One human; but preferably two or more.
 
-    ![Humans](http://i.imgur.com/hOJqe0z.png)
+    ![Humans](https://i.imgur.com/hOJqe0z.png)
 
 - [x] One Poulan Pro Motor B&s 19.5hp 46
 
