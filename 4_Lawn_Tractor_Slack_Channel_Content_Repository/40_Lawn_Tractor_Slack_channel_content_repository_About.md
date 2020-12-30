@@ -17,3 +17,5 @@ Non-GitHub image test:  ![electrical.png](https://files.slack.com/files-pri/T676
 Github image test:  ![lawn_tractor](https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
 
 Github image test Juan:  ![lawn_tractor](https://raw.githubusercontent.com/ros-agriculture/lawn_tractor/master/lawn_tractor.png) of https://github.com/ros-agriculture/lawn_tractor/blob/master/lawn_tractor.png
+
+[YouTube Playlists](ROS Agriculture YouTube Playlists https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists)
