@@ -8,4 +8,4 @@ PDFs of ROS Agriculture channels for July 15, 2020 to December 24, 2020:
 * [Random Channel](https://drive.google.com/file/d/1mUjDmAytnXGDRGWdt6xWk6-VGZUj09pJ/view?usp=sharing)
 * [ROS Channel](https://drive.google.com/file/d/1mUjDmAytnXGDRGWdt6xWk6-VGZUj09pJ/view?usp=sharing)
 
-* [YouTube Playlists](https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists)
+Also, see the [YouTube Playlists](https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists)
