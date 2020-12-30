@@ -1,4 +1,4 @@
-Welcome to the ros_lawn_tractor wiki! We are very happy that you are here and we hope that you will join our community, please [**check out this links**](https://github.com/ros-agriculture/lawn_tractor/wiki/links), where you can find much more information.. The main objective of this wiki is to organize the information that we have been collecting in a group and individual way and that it is useful to apply to your project.
+Welcome to the ros_lawn_tractor wiki! We are very happy that you are here and we hope that you will join our community, please [**check out these links**](https://github.com/ros-agriculture/lawn_tractor/wiki/links), where you can find much more information.. The main objective of this wiki is to organize the information that we have been collecting in a group and individual way and that it is useful to apply to your project.
 
 In order to sort the topics a little, we have made a brief content index.
 
