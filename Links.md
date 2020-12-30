@@ -3,7 +3,7 @@ This is a listing of relevant links for ROS Agriculture:
 * ROS Agriculture Website https://rosagriculture.org
 * ROS-A Google Docs https://drive.google.com/drive/u/0/folders/19LhkZiNeAoyKZX2OiOa8pUr3p2K_fKfV (request access from Matt)
 
-Videos
+Video Conferencing and Video Recordings
 * ZOOM: http://meet.ros-a.org for Meetings
 * Zoom invite link: https://us02web.zoom.us/j/143104309
 * ROS Agriculture YouTube Playlists https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists
