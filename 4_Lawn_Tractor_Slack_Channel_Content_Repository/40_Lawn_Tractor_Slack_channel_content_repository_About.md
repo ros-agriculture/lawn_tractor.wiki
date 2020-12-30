@@ -20,4 +20,4 @@ Github image test Juan:  ![lawn_tractor](https://raw.githubusercontent.com/ros-a
 
 [ROS Image](http://wiki.ros.org/custom/images/ros_org.png) of http://wiki.ros.org/custom/images/ros_org.png
 
-[YouTube Playlists](https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists)
+Test 2: ![YouTube Playlists](https://www.youtube.com/channel/UCnr6AObsHnHSGPge0HVlBpA/playlists)
