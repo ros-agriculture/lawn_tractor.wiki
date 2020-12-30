@@ -1,6 +1,8 @@
 
 Slack archives
 * PDF of [Slack Archive July 13, 2018 to October 1, 2019](https://drive.google.com/file/d/1-dni530vV81rz3dXKAwgGxoHmglwTqbf/view?usp=sharing)  Edit: Now with images!  Here is the previous non-image version that is 1/20th the size: [2018-19 text-only archive](https://drive.google.com/file/d/1TlmFjnAW3rOauD5KFUjVvgQZt4SNhaVM/view?usp=sharing).
+* HTML version of 2018-2019 archive at http://TCRobots.org/Lawntractor.html
+* GitHub Wiki version at https://github.com/ros-agriculture/lawn_tractor/wiki/40_Lawn_Tractor_Slack_7-15-2018_to_10-01-2020
 * [ROS Agriculture Slack General Channel 7/15/2019 to 12/24/2020](https://github.com/ros-agriculture/lawn_tractor/wiki/40_ROS-A-Slack-General-Channel-7-15-2019-to-12-24-2020)
 
 Possible solution for image retention is to use PDFs (although maybe not conducive to editing down to Wiki topics):
