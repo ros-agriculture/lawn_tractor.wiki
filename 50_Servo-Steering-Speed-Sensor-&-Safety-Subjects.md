@@ -1,6 +1,6 @@
 Safe Servo Steering Speed Sensors Subjects from Slack 2018-2019 Archive.
 
-Edited up to 2019-01-10 01:46
+Edited up to 2019-01-15
 
 2018-07-13 18:05 = Here is a variable speed library for servo motors. Haven't tried it yet <https://github.com/netlabtoolkit/VarSpeedServo>
 
@@ -238,11 +238,7 @@ Edited up to 2019-01-10 01:46
 
 2019-01-10 17:06 = Haha, it looks like a rugged solution. Might last longer than an actuator.
 
-2019-01-11 17:55 = Notes from the lawn tractor meeting: 11:44:54 From Matt Droter : Here link to all stations <http://www.rtk2go.com:2101/> 11:48:16 From Matt Droter : Map of stations <http://monitor.use-snip.com/map/> 11:51:23 From Jeff Sampson : <https://www.facebook.com/WVRTN/>
-
 2019-01-11 18:43 = There are two pots that can be adjusted on the SuperServo's. One is for range and one is for speed. <https://www.youtube.com/watch?v=_f3m2cNWxoY> It doesn't look like there is a way to adjust the default center position.
-
-2019-01-11 19:05 = Recording from today's meeting: <https://youtu.be/zorfwmK1hJk>
 
 2019-01-12 18:49 = One thought on a fail-safe for the servo is to use a Arduino Pro Mini to read the incoming PWM signal and then pass it though if it exists. If not, then send in the Neutral position for the transmission.[![](https://files.slack.com/files-pri/T676UDNG3-FFC69QC20/superservo200.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFC69QC20/superservo200.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -255,16 +251,6 @@ Edited up to 2019-01-10 01:46
 2019-01-12 20:31 = Here is a video of the test results. <https://youtu.be/ib1498VKeJ4>
 
 2019-01-12 20:51 = I assume the first part is direct to the battery. It appears to be working okay (other than a slight misalignment problem). Assuming the second part is the motor driver, I see it is doing lots of chattering and randomly quits completely. That could be due to the logic level of 3.3V from the Teensy and the L298 may want 5V logic level. Or the L298 may have an over current and/or over temp. I don't remeber if the L298 is that smart. But I recall it is only rated at 2A continuous.
-
-2019-01-12 21:14 = I can't load link for some reason
-
-2019-01-12 21:43 = The "battery vs motor controller" video? It works for me. I tried both links and both symbols on the picture and they all work. Maybe cut and paste the link to bypass Slack?
-
-2019-01-12 21:51 = The ol' 'works on my machine problem'....lol
-
-2019-01-12 21:51 = I'm on a plane on my phone...that's probably why
-
-2019-01-12 21:51 = Haha, youtube down?
 
 2019-01-12 21:55 = When I first installed the actuator it would go full forward and full back. The other day it would only go about 60%. It could be requiring more amps than the L298 can provide now.
 
