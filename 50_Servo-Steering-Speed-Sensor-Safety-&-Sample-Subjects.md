@@ -1,6 +1,9 @@
 Safe Servo Steering Speed Sensors Subjects from Slack 2018-2019 Archive.
 
-Edited up to 2019-01-15
+Edited up to 
+2019-04-17 20:13 = Who?s in charge of Mooseproofing?[![](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
+
+
 
 2018-07-13 18:05 = Here is a variable speed library for servo motors. Haven't tried it yet <https://github.com/netlabtoolkit/VarSpeedServo>
 
@@ -360,165 +363,17 @@ Edited up to 2019-01-15
 
 2019-01-16 23:07 = You may want to run your data logger (the red button). Turn it on for about a minute and view the file to see what is in it. I thing it dumps everything the GNSS receiver is sending. Then you can go back and see what was happening when it drops to float. Also note if you hear airplanes going over. And note if anything blocks the view between your two xbee radios. Like a person or a deer. It could be either satellite reception or radio reception that is causing problems.
 
-2019-01-16 23:15 = Thanks that is a good suggestion. This ublox center is a cool tool.
-
-2019-01-16 23:17 = You may be able to play back the files and watch them. But I haven't tried that.
-
-2019-01-18 03:29 = okay - lawntractor docker image successfully loaded (after reading the insrtuctions on the readme page :slightly_smiling_face: ) so, i see a tractor on my screen.... now what?
-
-2019-01-18 03:29 = do i need to run some motion sim or something?
-
-2019-01-18 03:30 = At the top of rviz click 2d nav goal and send the tractor on a mission
-
-2019-01-18 03:30 = WOOHOO!!!
-
-2019-01-18 03:31 = now what?
-
-2019-01-18 03:31 = :slightly_smiling_face:
-
-2019-01-18 03:31 = :wink:
-
-2019-01-18 03:31 = haha now upgrade to the lastest release that I just put on docker hub :-
-
-2019-01-18 03:31 = ah man
-
-2019-01-18 03:31 = ha
-
-2019-01-18 03:31 = like just now just now
-
-2019-01-18 03:32 = cuz i just pulled it like 5 minutes ago
-
-2019-01-18 03:33 = So close......[![](https://files.slack.com/files-pri/T676UDNG3-FFG9DS8UR/hub.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFG9DS8UR/hub.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-01-18 03:33 = doh
-
-2019-01-18 03:34 = Are you running on Windows?
-
-2019-01-18 03:34 = no...linux
-
-2019-01-18 03:35 = my guest VM is linux...
-
-2019-01-18 03:35 = hmmm...
-
-2019-01-18 03:36 = i cloned it into windows to a folder i share with linux ...
-
-2019-01-18 03:37 = wally@wally-VirtualBox:~/Documents/Projects/ros_lawn_tractor/docker$ ./start.sh non-network local connections being added to access control list : not foundoint.sh: line 6: exec: non-network local connections being removed from access control list
-
-2019-01-18 03:37 = ^^?
-
-2019-01-18 03:37 = at the airport - gonna relocate - brb
-
-2019-01-18 03:40 = K thanks for testing it out.
-
-2019-01-18 03:55 = I'll clone it in linux directly..then try it again
-
-2019-01-18 17:59 = Notes from the lawn tractor meeting: 11:01:40 From Al : <https://www.swarmfarm.com/> 11:04:38 From Al : <https://www.youtube.com/watch?v=n_KM5tPtz-U> 11:37:10 From Matt Droter : Teensy 3.5 <https://www.pjrc.com/store/teensy35.html>
 
 2019-01-18 18:19 = servo hardware[![](https://files.slack.com/files-pri/T676UDNG3-FFHGHEM18/img_20190118_121635.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFHGHEM18/img_20190118_121635.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-01-18 18:25 = This would make adjusting the connecting arm easier <https://www.ebay.co.uk/itm/Stainless-Steel-M6-Threaded-Stud-Rod-Link-Left-Hand-Right-Hand-Thread-100mm-R6S-/263310719741>
-
-2019-01-18 22:01 = Are you supporting both ends of the servo? If not you might consider it. Also make sure you order new ball sockets so you have both right and left hand threads.
-
-2019-01-18 22:03 = Also, did you adjust the end limits of the servo? Isn't there a pot to adjust that?
-
-2019-01-18 22:13 = Yes, on the inside of the servo I adjusted the range.
-
-2019-01-19 00:30 = Good writeup of how to make an odometry node from motor speed and wheel angle <https://medium.com/@waleedmansoor/how-i-built-ros-odometry-for-differential-drive-vehicle-without-encoder-c9f73fe63d87>
-
-2019-01-19 03:58 = Recording of this weeks lawn tractor meeting: <https://youtu.be/O8BlcKsT-ic>
-
-2019-01-19 17:35 = Do any of these look like the correct size? <https://www.ebay.com/itm/M6-6mm-NEW-Double-Threaded-Rods-S304-rod-tooth-Stud-bolts/391624753888?hash=item5b2ea782e0:m:mAr7xaxeOmEuEzWlHEscNgw:rk:4:pf:0&var=660729859773>
-
-2019-01-21 22:20 = @ See url above. What length would you order?
-
-2019-01-21 22:25 = I had the 100mm rod. I did cut about .5" off to get the right length. It doesn't look like the link above are both left and right hand threads. By having both you can adjust the length.
-
-2019-01-21 22:28 = More specifically you have finer control of the length. Without the right/left hand thread you have to adjust it one full turn at a time. So the resolution is whatever your threads/inch is.
-
-2019-01-22 20:37 = You can change the output rate of the ardusimple RTK unit to 5 hz. In the u-center under messages change the Measurement Period to 200 ms. They ran this test at 5 hz <https://www.ardusimple.com/testing-simplertk2b-accuracy-in-rtk-base-rover-configuration/>[![](https://files.slack.com/files-pri/T676UDNG3-FFMAEPQUX/rates.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFMAEPQUX/rates.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-01-22 20:40 = Nathan, from Sparkfun, claimed you could set it to 12.5hz. But I don't know where he got that info.
-
-2019-01-22 20:44 = It appears that Tim, from rtklibexplorer, is also running at 5hz. <https://rtklibexplorer.wordpress.com/2018/11/30/a-first-look-at-the-u-blox-zed-f9p-dual-frequency-receiver/>
-
-2019-01-22 20:46 = Started to get checksum errors: [WARN] [1548189766.873142]: Received a sentence with an invalid checksum. Sentence was: 'V*09' [WARN] [1548189776.776314]: Received a sentence with an invalid checksum. Sentence was: 'V*0E' [WARN] [1548189782.983019]: Received a sentence with an invalid checksum. Sentence was: '7,1*68' I increased the baud rate to 115200 at 10 hz
-
-2019-01-22 20:47 = On page 4 of the data sheet they list update rates based on how many satellites you are tracking. <https://www.u-blox.com/sites/default/files/ZED-F9P_DataSheet_%28UBX-17051259%29.pdf>
-
-2019-01-22 21:04 = Still getting checksum errors at 1hz at 57600 [WARN] [1548190885.090310]: Received a sentence with an invalid checksum. Sentence was: '5,1*7A' [WARN] [1548190902.090907]: Received a sentence with an invalid checksum. Sentence was: '5,1*78' [WARN] [1548190928.093294]: Received a sentence with an invalid checksum. Sentence was: '4,7*7E' [WARN] [1548190950.079518]: Received a sentence with an invalid checksum. Sentence was: '0,1*60' [WARN] [1548190966.072737]: Received a sentence with an invalid checksum. Sentence was: '1' [WARN] [1548190972.078813]: Received a sentence with an invalid checksum. Sentence was: 'B' [WARN] [1548191007.085866]: Received a sentence with an invalid checksum. Sentence was: '1,6*6D' [WARN] [1548191009.072276]: Received a sentence with an invalid checksum. Sentence was: 'V*0B' [WARN] [1548191013.084351]: Received a sentence with an invalid checksum. Sentence was: '2,6*65' [WARN] [1548191042.087800]: Received a sentence with an invalid checksum. Sentence was: '0,2*74'
-
-2019-01-22 21:07 = Which baud rate are you changing? The one for the radios or the one to the laptop? You can probably leave the correction data transmitting at 1hz and run the rover at a higher update rate.
-
-2019-01-22 21:09 = I have been changing UART 1 Still getting them at 1 hz
-
-2019-01-22 21:14 = If you mean UART1 on the F9P, which is connected to the xbee UART2. then keep in mind both modules (on the rover) have to have the same baud rate. Also it might be that the base end has to have both UARTS set to match the ones on the rover. But that may not be required. It depends how much the xbee buffers and transmits data.
-
-2019-01-22 21:16 = Inside of the u-center it says UART1 is that the same port as the ardusimple Power+GPS
-
-2019-01-22 21:25 = I was wrong, on this page <https://www.ardusimple.com/simplertk2b-hookup-guide/> it says "TX2: XBee UART TX (this pin is also connected to ZED-F9P UART2 RX). RX2: XBee UART RX (this pin is also connected to ZED-F9P UART2 TX)." So I assume UART is connected to the Arduino pins in parallel with the Pixhawk connector. So I don't think you want to be changing UART1. It goes nowhere. I don't know why the u-center software thinks it knows where UARTs are connected... Or are you saying you are changing the baudrate of the USB connection?
-
-2019-01-22 21:32 = Oh, "Inside of the u-center it says UART1 is that the same port as the ardusimple Power+GPS" you were asking if it was that same port? I thought you said u-center was telling you that.
-
-2019-01-22 21:34 = If you are at a window like this, UART1 and UART2 are the physical UARTs on the module. USB is the connection you are talking to. (I think, I don't have my board here.)[![](https://files.slack.com/files-pri/T676UDNG3-FFMC3C71V/2019_01_22_15_31_37_u_center_18.11.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFMC3C71V/2019_01_22_15_31_37_u_center_18.11.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-01-22 21:36 = I am connecting through the USB port. Not sure if the baud rate applies to that connection. I have been changing the nmea_navsat serial driver baud rate but still getting checksum errors
-
-2019-01-22 21:41 = Oh, you didn't mention you were using the nmea_navsat driver. (Or maybe you did and I missed it.) I think the USB port on the Ardusimple board doesn't care about baud rate. DId this work before you started changing things? You could try connecting to the F9P with a serial terminal and see if the data coming out looks correct.
-
-2019-01-22 21:43 = Sorry I didn't mention it. That is where I am getting the checksum errors. I tried changing the nmea_navsat baud rate from 19200 through 256000 and still getting drops
-
-2019-01-22 21:53 = Could it be a CR/LF problem? Maybe an extra character is getting included in the checksum. In you list: '5,1*78', the two numbers after the * are the checksum. If you get real ambitious you could go into nmea_navsat and find the line that calculates the checksum and verify it is converting the right characters. Does the checksum error happen at a 1 hz rate or just intermittently?
 
 2019-01-22 22:06 = There appear to be other ROS drivers. Here is one for instance: <http://wiki.ros.org/ublox>
 
 2019-01-22 23:02 = If you are running the standard driver, try going to this code: <https://github.com/ros-drivers/nmea_navsat_driver/blob/master/src/libnmea_navsat_driver/checksum_utils.py> and where it says if len(split_sentence) != 2: #No checksum bytes were found... improperly formatted/incomplete NMEA data? return False try printing out the length. If it is 3 then it is probably counting an extra CR character.
 
-2019-01-22 23:06 = Or was the error supposed to say this: [WARN] [WallTime: 1410482893.088193] Received a sentence with an invalid checksum. Sentence was: $GPGSA,M,3,16,32,20,11,22,01,,,,,,,2.71,1.81,2.01*04 Which means you lost a whole bunch of stuff.
-
-2019-01-22 23:35 = The ublox looks like a nice package they don't have the config file for the F9P yet. There may be some issues.
-
-2019-01-22 23:40 = I looked at the data from minicom and it there are sentences that are coming in broken: $GPGSV,3,3,11,27,30,045,37,28,28,259,,30,32,314,35,6*5C $GLGSV,4,1,13,65,11,326,22,70,00,185,,71,29,224,19,72,34,285,32,1*7D $GLGSV,4,2,13,73,42,032,24,74,36,326,48,75,01,286,,80,06,082,,1*7F $GLGSV,4,3,13,82,04,023,,83,37,061,40,84,38,138,35,85,02,180,,1*73 $GLGSV,4,4,13,1*7A $GLGSV,3,1,12,65,11,326,21,70,00,185,,71,29,224,31,72,34,285,33,3*71 V*08 $GNVTG,,T,,M,0.024,N,0.044,K,A*3B $GNGGA,233916.60,3007.45596,N,09725.80261,W,1,12,0.45,134.4,M,-24.1,M,,*7B $GNGSA,A,3,23,11,07,28,27,18,30,09,08,,,,1.06,0.45,0.96,1*0A
-
-2019-01-22 23:40 = The wrap messes up the broken lines
-
-2019-01-22 23:46 = Running rostopic hz you can see a dropped message. Each window should have 5 messages: average rate: 5.000 min: 0.179s max: 0.225s std dev: 0.00512s window: 160 average rate: 4.999 min: 0.179s max: 0.225s std dev: 0.00518s window: 165 average rate: 5.001 min: 0.179s max: 0.225s std dev: 0.00514s window: 170 average rate: 5.000 min: 0.179s max: 0.225s std dev: 0.00512s window: 174 average rate: 4.971 min: 0.179s max: 0.395s std dev: 0.01557s window: 179
-
-2019-01-22 23:50 = The GPGSA and GPGSV don't come out the fast rate. Unless you sped them up also. If you did that might be a problem. Usually they only come out every 3 seconds or so.
-
-2019-01-22 23:53 = I was hoping the GGA message would be okay and not drop. But from the rostopic hz test (only GGA) it looks like some of those are missing. Not sure what effect that will have on robot_localization.
-
-2019-01-23 00:16 = If you dump the GGA messages to a file you can look at the timestamps and verify if they are all coming out or not. Rostopic hz may misscount since it is asynchronous. Other messages may not have timestamps.
-
-2019-01-23 00:26 = It could be that you have some uBlox messages turned on and it is inserting garbage into your NMEA stream. If you put it back on u-center and watch the packet console and binary console, I think that will show you if you have extra stuff mixed in.
-
-2019-01-23 00:27 = If you watch the Text Console in u-center do you see broken lines?
-
-2019-01-23 00:28 = Good point about turning off unused messages. I think we just want GGA RMC and VTG
-
-2019-01-23 00:37 = Didn't catch any in the u-center running at 10 hz. Tested again on minicom and they are showing up: $GNRMC,003614.30,A,3007.45480,N,09725.80247,W,0.050,,230119,,,A,V*01 $GNVTG,,T,,M,0.050,N,0.093,K,A*32 4.1,M,,*79 $GNGSA,A,3,28,11,07,23,30,17,09,18,08,01,,,1.06,0.49,0.93,1*01 $GNGSA,A,3,84,75,72,83,73,85,74,65,,,,,1.06,0.49,0.93,2*0B u-center filtering?
-
-2019-01-23 00:41 = There is something about USB frame rates or frame sizes that may affect how data gets transferred. I don't recall how to change that. Maybe it was a WIndows thing. Maybe search up Linux USB issues on Google.
-
-2019-01-23 00:50 = Try a different USB port on your computer. Or bypass a hub, if you are using one. Maybe try a different cable. Kick it. Try powering it with two USB cables to see if that helps.
-
-2019-01-23 00:54 = I disabled the GSA and GSV messages Ran for 6 min at 10 hz and no GGA drops average rate: 10.000 min: 0.075s max: 0.129s std dev: 0.00506s window: 6005
-
-2019-01-23 00:56 = Sweet...
 
 2019-01-23 01:02 = Thanks for your help Jeff[![](https://files.slack.com/files-pri/T676UDNG3-FFLBUJRV1/easy.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFLBUJRV1/easy.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-01-23 01:03 = I think in u-center there is an option to dump your receiver configuration to t file on your computer. You may want to do that before you totally screw up something. :slightly_smiling_face:Or maybe a factory reset will let you start over.
-
-2019-01-23 01:03 = Good thinking
-
-2019-01-23 04:32 = Something I forgot to mention in the Tuesday video meeting, I ordered one of those giant servos. I might try to do steering with it. I'll have to try the self centering modification.
-
-2019-01-23 16:47 = One upgrade to the self-centering modification would be to add a relay to the servo power from the Mini Pro. The Mini Pro is powered from the servo electronics and this creates a race condition between when the servo motor gets power and when the Mini Pro boots and sends out a signal. In the current setup, the servo wins. During normal driving, the Mini Pro has power and will handle any loss of signal from the robot control board.
-
-2019-01-23 16:51 = How noticeable is that? Does the servo just make a thump? Or does it actually move? I would expect the Arduino to come up fast enough to prevent that. It could be the start up code in the Pro Mini, or its power regulator taking time, or it could be the 5V output from the servo is delayed for some reason.
-
-2019-01-23 18:38 = @ This is the dubins path planner that Sam has been working on. It takes in two poses (x,y,yaw) then it will make a path based on your robot.
 
 2019-01-24 02:37 = Sharing Pure Pursuit repos that i found useful -
 
@@ -536,23 +391,11 @@ Edited up to 2019-01-15
 
 2019-01-24 02:56 = *larics/pure_pursuit* and *Singh-sid930/a_stars_pure_pursuit* - noteworthy repos (and ROS package) although I recommend going through all
 
-2019-01-24 16:02 = @ I was just looking at your git hub code. As far as the startup problem, you might want to put a "myservo.writeMicroseconds(transCenter);" in setup so it has a good pulse right up front. Also it looks like you might be mixing millis and micros in your time calculations. Being off by a factor of 1000 can really screw things up.
-
-2019-01-24 16:29 = Yes, need to write after initializing the pin. I am using micros to measure the signal length. Millis as a heartbeat timeout for the last message received. Right now it is set to 3 seconds. This may be a little long.
-
-2019-01-25 01:08 = Hi everyone, I would like to contribute to this project. I was wondering if you could let me know what issues you currently have and how I can help. I have a laptop and a Raspberry Pi and some sensors to experiment with. I am watching the meeting videos but I was wondering if someone can get me up to speed. May I join the shared Drive? This is my email:
-
-2019-01-25 01:10 = I can also help you with documenting the process, writing guidelines and tutorials, and make it easier for other to jump on board.
 
 2019-01-25 13:55 = Interesting read addressing requirements for a navigation system <https://github.com/ros-planning/navigation2/blob/master/doc/requirements/requirements.md>
 
 2019-01-25 17:45 = Notes from the lawn tractor meeting: 11:20:06 From Matt Droter : ROS 2 Navigation <https://github.com/ros-planning/navigation2/blob/master/doc/requirements/requirements.md> 11:21:27 From Jeff Sampson : Other comments on updating the standard navigation stack: <https://roscon.ros.org/2018/presentations/ROSCon2018_PlanningToPlan.pdf> 11:22:27 From Jeff Sampson : <https://vimeo.com/293314190> 11:24:02 From Jeff Sampson : <https://vimeo.com/292702885> 11:31:08 From Jeff Sampson : Integrating GPS and IMU to form INS:<https://vimeo.com/293538067> 11:31:36 From Jeff Sampson : <https://vimeo.com/293538067> 11:31:46 From Jeff Sampson : <https://roscon.ros.org/2018/presentations/ROSCon2018_INSNavstack.pdf>
 
-2019-01-25 18:30 = @ - welcome to the community, I would recommend joining our weekly meetings, happens every Tuesdays @9 PM EST, we usually go through current project updates, where you can ask questions, also pl browse through all channels and join any/all you like.
-
-2019-01-25 18:36 = Thank you @, I will join you in the next meeting.
-
-2019-01-25 18:41 = @ - you are welcome
 
 2019-01-26 00:49 = Hey, I just found something. On this page: <https://www.ardusimple.com/simplertk2b/> It says: "Ready for SSR correction services Get worldwide coverage over the air corrections to achieve amazing centimeter level accuracy without the need of a base station". I think this is what SwiftNavs Skylark service will broadcast. If you can find an Internet site publishing this for free you may able to use this instead of RTK corrections. But it would have to be tracked down to see if my speculations are true. Here is some more info on the technique: <https://rtklibexplorer.wordpress.com/2018/05/08/using-ssr-corrections-with-rtklib-for-ppp-solutions/>
 
@@ -578,37 +421,14 @@ Edited up to 2019-01-15
 
 2019-01-26 22:44 = Maybe some Ferrite Core Cord Rings for the motor power lines? <https://www.amazon.com/Ferrite-Noise-Filter-Cable-3-5mm/dp/B01N0AV746/>
 
-2019-01-26 23:03 = Recording from this weeks meeting: <https://youtu.be/G_GPEW6OKL0>
-
-2019-01-27 02:41 = As far as the ferrites, I always thought they were to suppress RF emission. But they may work for the current problem.
-
-2019-01-29 14:21 = I am using the Ubiquity Robotics image for Raspberry Pi and often get error messages saying there is no space in the system. Have you experienced such an issue?
-
-2019-01-29 14:23 = What size SD card are you using in the Pi?
-
-2019-01-29 14:23 = 8GB
-
-2019-01-29 14:25 = I tried to install GParted to check the size of the partitions but I got the same error message: there is no space left on the device.
-
-2019-01-29 14:30 = A 16 GB sd card is recommended. If you run $df on the command line what do you get for /dev/root? On my Pi it is taking up about 5.5 gigs on a 32 gig sd card. $df Filesystem 1K-blocks Used Available Use% Mounted on /dev/root 30191404 5413216 24761804 18% /
-
-2019-01-29 14:44 = I get: /dev/root Used: 4305552 Available: 3122708
-
-2019-01-29 14:45 = Sometimes I get the same message when I press tab while I am typing a command. Even auto-completion complains about space.
-
-2019-01-29 14:47 = Looks like you have enough disk space. There is a forum for Ubiquity Robotics here: <https://forum.ubiquityrobotics.com/> They may have seen the problem before.
-
-2019-01-29 15:08 = Might not have installed correctly. It doesn't sound like it resized the image after install: NOTE: When the Raspberry Pi boots for the first time, it resizes the file system to fill the SD card, this can make the first boot take some time.
 
 2019-01-29 22:19 = Reran separate power to the motors. Same noise on all sensors. Found this article on ground loops. Going to try to separate out the grounds next. <http://robotsforroboticists.com/grounding-avoiding-ground-loops/>
 
 2019-02-01 03:45 = Call to collaborate -- ROS package *ros_lawn_tractor* github repo - planning for release 0.2.0, pl find further detail in attached pdf document
 
-2019-02-01 03:47 = ros_lawn_tractor package, planning release of version 0.2.0[![](https://files.slack.com/files-pri/T676UDNG3-FFUFNL81W/ros-a_planning_01312019.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFUFNL81W/ros-a_planning_01312019.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
+2019-02-01 03:47 = ros_lawn_tractor package, planning release of version 0.2.0 [![](https://files.slack.com/files-pri/T676UDNG3-FFUFNL81W/ros-a_planning_01312019.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FFUFNL81W/ros-a_planning_01312019.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-02-01 18:09 = Notes from today's lawn tractor meeting: 11:38:05 From Al Jones : Fault conditions: hit a tree, emergency noted by operator, vehicle flips, flat tire, spinning wheels, outisde of geo fence 11:40:10 From Al Jones : low voltage 11:41:01 From Sohin Shah : It is also important to determine the level of emergency 11:43:57 From Al Jones : fuel level 11:46:44 From Sohin Shah : <https://www.youtube.com/watch?v=GAveEaNZZZE&feature=share> 11:47:47 From Al Jones : fault: loss of location awareness 11:49:11 From Al Jones : fault: loss of required communication 11:53:46 From Sohin Shah : Interesting answer I came across recently relating to imu data: <https://answers.ros.org/question/50870/what-frame-is-sensor_msgsimuorientation-relative-to/> 12:04:43 From Sohin Shah : <http://www.ros.org/reps/rep-0105.html#earth>
 
-2019-02-02 14:24 = Recording from this weeks meeting: <https://youtu.be/_H1yMt-aLJc>
 
 2019-02-02 17:59 = Added document to GDrive as Doc so we can edit and add comments. <https://docs.google.com/document/d/1xEv5cN9efXUHNtAEJnFgKFeGHnYWLcsFHTCI6nQKX8g/edit?usp=sharing>[![](https://docs.google.com/document/d/1xEv5cN9efXUHNtAEJnFgKFeGHnYWLcsFHTCI6nQKX8g/edit?usp=sharing)](https://docs.google.com/document/d/1xEv5cN9efXUHNtAEJnFgKFeGHnYWLcsFHTCI6nQKX8g/edit?usp=sharing)
 
@@ -626,11 +446,6 @@ Edited up to 2019-01-15
 
 2019-02-06 16:38 = That is a "battery eliminator" feature. So you can plug the servo directly into an R/C receiver and it powers the receiver. No need for extra batteries. But it is good to be aware of.
 
-2019-02-06 19:45 = @ Hi Jim, this is the lawn tractor channel.
-
-2019-02-06 19:45 = has joined #lawntractor
-
-2019-02-08 18:00 = Notes from the lawn tractor meeting: 11:50:25 From Sohin Shah : <https://robots.ieee.org/robots/anymal/> 11:53:33 From Sohin Shah : <https://www.anybotics.com/anydrive/#ad-features> 11:56:47 From Sohin Shah : <https://www.anybotics.com/anymal/> 11:57:08 From Jeff Sampson : This may apply to motors: <http://www.kerrywong.com/2012/01/26/a-short-guide-on-motor-electrical-noise-reduction/>
 
 2019-02-08 18:35 = Here is a video on putting diodes on relays: <https://www.youtube.com/watch?v=LXGtE3X2k7Y> This article has the same pictures as the meeting post but may just be discussing RF emission: <http://www.recentscientific.com/sites/default/files/2485.pdf> Another simple tutorial on small motors: <https://www.pololu.com/docs/0J15/9> I expected to find better info, maybe I just need to look harder.
 
@@ -666,31 +481,6 @@ Edited up to 2019-01-15
 
 2019-02-13 20:48 = Check to see if your ARM CPU has output control. Look for "high speed" and "drive level". Set it for the highest speed and the highest drive level they offer.
 
-2019-02-15 16:01 = @ Hi Ross, this is the lawn tractor channel.
-
-2019-02-15 16:01 = has joined #lawntractor
-
-2019-02-15 16:14 = Hi all. The meeting starts in about 45 mins right?
-
-2019-02-15 16:15 = Correct.
-
-2019-02-15 16:16 = It is the same link as the Tuesday night meetings: Web meeting link: <http://meet.ros-a.org> Meeting ID is: 143104309
-
-2019-02-15 18:28 = Notes from the lawn tractor meeting: 11:14:35 From Jeff Sampson : Kyler Laird's repository: <https://github.com/kylerlaird?tab=repositories> 11:23:10 From Al Jones : <https://aws.amazon.com/deepracer/> 11:35:48 From Al Jones : machine rebooting, be back in 5 11:41:01 From Al Jones : <http://deepsouthrobotics.com/2017/04/20/spilling-the-beans-on-rtk/> 11:41:58 From Al Jones : <https://rtklibexplorer.wordpress.com/2017/10/13/rtklib-solution-accuracy/> 11:42:41 From Jeff Sampson : Ground radar speed sensors: <http://www.dickey-john.com/products/agriculture/ground-speed-sensing/> 11:54:01 From Ross V. : <https://ams.com/as5048a> 11:54:07 From Ross V. : <https://ams.com/documents/20143/36005/AS5048_DS000298_4-00.pdf/910aef1f-6cd3-cbda-9d09-41f152104832> 11:57:07 From Ross V. : <https://eu.mouser.com/new/ams/ams-as5162/> 11:59:55 From Ross V. : This is the dual beam radar I was thinking of 11:59:56 From Ross V. : <http://salesmanual.deere.com/sales/salesmanual/en_NA/tractors/attachments/electrical_and_lights/waterloo_common_radar_code_9023.html> 12:00:54 From Sohin Shah : ESRI shapefile 12:02:16 From Sohin Shah : DCEL 12:02:42 From Sohin Shah : <https://www.ti.inf.ethz.ch/ew/lehre/CG12/lecture/Chapter%205.pdf>
-
-2019-02-15 22:01 = Recording from the lawn tractor meeting: <https://youtu.be/OKIcIJqtBUg>
-
-2019-02-22 18:00 = Notes from the lawn tractor meeting: 11:03:08 From Sohin Shah : <https://www.washingtonpost.com/news/national/wp/2019/02/17/feature/inside-the-race-to-replace-farmworkers-with-robots/?utm_term=.78b576e9f3d0> 11:13:29 From Matt Droter : Robot Localization tutorial <https://github.com/methylDragon/ros-sensor-fusion-tutorial> 11:41:50 From Matt Droter : Diagnositics <https://github.com/CPFL/Autoware/tree/master/ros/src/common/libs/diagnostics_lib> 11:44:03 From Matt Droter : LinoRobot Base Robot Software <https://github.com/linorobot/linorobot/wiki> 11:51:18 From Sohin Shah : <https://github.com/linorobot/linorobot/wiki/1.-Getting-Started>
-
-2019-02-22 21:13 = Recording from the lawn tractor meeting: <https://youtu.be/WJAqIiH9ink>
-
-2019-02-25 23:40 = My lawn tractor was picked up today by my welder guy. He is going to: a. Mount he steering motor b. Fasten the gas tank behind where the steering motor will be mounted c. Fasten the transmission control servo in front of the transmission d. Fasten the battery above the transmission e. Put a lever in place to hold the cutting deck in place and offer a few depth slots d. Mount a flat piece of metal above where the gas tank will be to have a place to mount the electronics. We are trying to keep everything basically no higher than the top of the motor if you are looking at it sideways. He said it should take him about a week.
-
-2019-03-01 03:14 = @ Not that you need it, but I came across this this python based pure pursuit code: <https://github.com/FRC3184/purepursuit/blob/master/py_pursuit_pathing/pursuit.py>
-
-2019-03-01 14:21 = @ - thanks for sharing, similar approach, i like type hinting usage in the code base and usage of numpy
-
-2019-03-01 20:38 = Recording from the lawn tractor meeting: <https://youtu.be/th3QBcdPz5g> 00:18:20 Matt Droter: 8 Channel Relay: <https://www.amazon.com/Elegoo-Module-Optocoupler-Arduino-Raspberry/dp/B01HCFJC0Y/ref=sr_1_6?keywords=8+channel+relay&qid=1551460552&s=gateway&sr=8-6> 00:20:58 Matt Droter: Base robot software: <https://github.com/linorobot/linorobot> 00:27:35 ssohin: <https://www.ebay.com/itm/JSN-SR04T-2-0-DC5V-Ultrasonic-Distance-Measuring-Transducer-Sensor-Waterproof/172267770126?hash=item281bf5910e:g:N-8AAOSwSONcSnew:rk:3:pf:1&frcectupt=true>
 
 2019-03-02 01:54 = Laying out my electronics board.[![](https://files.slack.com/files-pri/T676UDNG3-FGNMRHET0/image_from_ios.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FGNMRHET0/image_from_ios.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -704,25 +494,10 @@ Edited up to 2019-01-15
 
 2019-03-06 03:33 = Last Friday we briefly talked about using an electric power steering unit with its own controller. I spent several hours researching it. I came up with "maybe". The biggest catch is the you need a "fail safe" version. The ones that people already have need the adapter that you can but on eBay for about $50. I found no one explaining what is in the box. I have a good idea but it would take some work (once it warms up outside). Another guy says Japanese units work in fail safe mode. <https://www.stangnet.com/mustang-forums/threads/35-electric-power-steering-with-fail-safe-no-ebay-module-and-no-caster-issues.894051/> Beyond that it would require faking out the torque sensors with a voltage. So it may be possible. Maybe a different model would also have a built-in steering angle sensor.
 
-2019-03-08 18:02 = Notes from the lawn tractor meeting: 11:20:06 From Matt Droter : Electric power steering unit: <https://www.ebay.com/itm/05-10-Chevy-Cobalt-Saturn-Ion-Power-Steering-Pump-Electric-Motor-OEM/183232113756?hash=item2aa97c2c5c:g:8LEAAOSwZlZaBfz7> 11:22:22 From Matt Droter : Fail safe electric power steering: <https://www.stangnet.com/mustang-forums/threads/35-electric-power-steering-with-fail-safe-no-ebay-module-and-no-caster-issues.894051/> 11:26:33 From Matt Droter : Open Source Car Control - <https://github.com/PolySync/oscc> 11:26:42 From Matt Droter : <https://www.youtube.com/watch?v=NEQMAmXoeaE>
-
-2019-03-08 22:33 = Recording from this weeks meeting: <https://youtu.be/ipBpomIwx1c>
-
-2019-03-12 02:02 = Two small steps. First, modelling a holder to use to mount my RPi and 8 channel relay to a board.[![](https://files.slack.com/files-pri/T676UDNG3-FGWG68SRM/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FGWG68SRM/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-03-12 02:06 = Second, to get it wired up and testing the script from this video. <https://www.youtube.com/watch?v=Ur0w7VeLX08>
-
-2019-03-14 16:48 = @ have you tried installing a new bootloader on the Arduino in your SuperServo200? That is probably why you have a delay when you first turn it on. <https://forum.arduino.cc/index.php?topic=165016.0>
-
-2019-03-14 16:58 = That looks interesting. Haven't tried that approach.
 
 2019-03-15 02:37 = Can somebody tell me how many wires are on your Chevy/Saturn electric power steering unit? I found this page which looks like it might be correct. But I don't know about model year and what differences are. And I can't really read this schematic. But it looks like power, ground, 2 torque sensors, motor, ignition, 4 wires that say communication. I'm still trying to figure out what the serial bus is... <https://www.autocats.ws/manuals/chevrolet/tis0409/en/Documents_2008/HHR/SM-A/1887480.en.html#>
 
 2019-03-15 05:04 = I can't find it now. But I found a page that said the Saturn Vue of the 2005ish vintage has 2 power wires, maybe an ignition wire and 2 data wires. Another page says the data lines are Class 2 Serial Bus. That might be one of the buses that is on the ODBII connector under the dash board. So I might be getting closer.
-
-2019-03-15 19:51 = Recording from the lawn tractor meeting: <https://youtu.be/SsqqjrB5-0U>
-
-2019-03-16 13:56 = @ I have the cobalt electric power steering version. If it helps I can mail you this controller.
 
 2019-03-16 14:54 = @ I added the steer sensor wiring diagram to the steer motor setup page: <https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller>
 
@@ -748,9 +523,6 @@ Edited up to 2019-01-15
 
 2019-03-22 16:20 = Top of Teensy holder[![](https://files.slack.com/files-pri/T676UDNG3-FH74WSN9H/3_22_19__6_34_am_office_lens_1.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FH74WSN9H/3_22_19__6_34_am_office_lens_1.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-03-22 16:33 = Notes from the lawn tractor meeting: 11:01:34 From Matt Droter : Radar <https://www.sparkfun.com/products/14811> 11:18:11 From Matt Droter : Teensy 3.5 socket <https://www.tindie.com/products/loglow/teensy-3536-socket-kit/> 11:20:27 From Sohin Shah : <https://www.tindie.com/stores/raster/>
-
-2019-03-22 18:24 = Recording from the lawn tractor meeting: <https://youtu.be/LYzDStkrsUk>
 
 2019-03-24 06:34 = I made some progress today (Saturday). I got a bracket welded onto my front axle. And I made brackets to mount the Super Servo 200 onto that. The servo is part of the axle assembly so as the axle tilts back and forth the servo follows it.[![](https://files.slack.com/files-pri/T676UDNG3-FH953TU9M/dscn0431.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FH953TU9M/dscn0431.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -768,99 +540,14 @@ Edited up to 2019-01-15
 
 2019-03-26 03:21 = I couldn't find a bigger hammer. But I did find a hacksaw, file and drill. It turned out relatively well for a prototype. And here is a short video, also. <https://youtu.be/l7Ps-Q_GHLE>[![](https://files.slack.com/files-pri/T676UDNG3-FH9KD8FU4/dscn0459.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FH9KD8FU4/dscn0459.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-03-26 13:58 = Awesome Jeff!
-
-2019-03-27 01:48 = Amazing fabricating skills, simply awesome.
-
-2019-03-27 16:12 = There is a new section on the website for the lawn tractor project. <http://rosagriculture.org/docs/lawn-tractor/> Here is a video on adding content <https://www.useloom.com/share/2c512885fb8846ff8d7900dbce52f5dd>
-
-2019-03-28 19:19 = A guy was supposed to replace my furnace this morning. While I was waiting for him I was looking at my mini tractor front axle and the Super Servo 200 to see if they are going to fit together. Just holding the pieces together it looks like it might work. If I get a chance tonight I will drill some holes and try to attach a steering push rod to see if it is going to work.
-
-2019-03-29 16:59 = Notes from the lawn tractor meeting: 11:07:51 From Al Jones : <https://www.amazon.com/LewanSoul-Digital-Controller-Voltage-Display/dp/B07485M6PH/ref=sr_1_1_sspa?hvadid=77927940816536&hvbmt=bb&hvdev=c&hvqmt=b&keywords=servo+tester&qid=1553875642&s=gateway&sr=8-1-spons&psc=1> 11:08:34 From Al Jones : <https://www.amazon.com/SIKAF-MALL-Digital-Consistency-Controler/dp/B06WVM46KB/ref=sr_1_3?hvadid=77927940816536&hvbmt=bb&hvdev=c&hvqmt=b&keywords=servo+tester&qid=1553875691&s=gateway&sr=8-3> 11:45:16 From Jeff Sampson : Cub Cadet fuel pump: <https://www.google.com/search?q=cub+cadet+fuel+pump&rlz=1C1GGRV_enUS762US762&oq=cub+cadet+fuel+pump&aqs=chrome..69i57j0l5.7343j0j7&sourceid=chrome&ie=UTF-8>
-
-2019-03-29 17:26 = "...in tank fuel pump..." mentioned here. The segment starts at about 5:45. <https://www.youtube.com/watch?v=6_MvE83accc>
-
-2019-03-29 19:14 = Recording from the lawn tractor meeting: <https://youtu.be/-BewtBuwrtw>
-
-2019-04-02 19:39 = Now this guy does amazing fabrication with very little. Part two is the fun part. <https://www.youtube.com/watch?v=InvF9e5kyjo>
-
-2019-04-03 02:07 = Ran some tests with the bug fix Matt suggested for the faulty boards JSN SR04 v2. Here's the output. Notice the junk 1020 value. It is 56, but the it turns into 1020 for reasons I cannot think of. I wrote some hacky code for this, it'll be nice if anyone can review it as well.[![](https://files.slack.com/files-pri/T676UDNG3-FHHKP38PJ/-.txt?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHHKP38PJ/-.txt?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-04-03 02:09 = Here's the .ino file. I used a Teensy 3.5 Board to get the above output.[![](https://files.slack.com/files-pri/T676UDNG3-FHM4SC3HD/distance_ino.c?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHM4SC3HD/distance_ino.c?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-04-03 03:07 = I would look at the sensor and see what the max distance is. Is it 1.020m? What does the pulsein command return if it sees no return? Try putting a delay between each read of the sensor. That gives the random echos time to dissipate before you fire the next one.
-
-2019-04-03 17:17 = @ when you change distances does the junk value remain the same?
-
-2019-04-03 17:25 = Also, try changing the delay in line 30 from 20us to 30us. Just to see if that affects it.
-
-2019-04-03 17:50 = The output is being published in sets of four data points. The junk value is repeatedly being received from the same sensor each time(shows 56 as 1020). However, it does publish the correct value every now and then. All the sensors are fixed on a table, so they all should be reading constant values( which, three of the four do) Now, I plan to test each one of them individually.
-
-2019-04-03 17:51 = The max distance is 4.5 m . I'll try the delay next, thanks!
-
-2019-04-03 18:13 = @ This is the electric power steering motor we have been using <https://www.ebay.com/itm/05-10-Chevy-Cobalt-Saturn-Ion-Power-Steering-Pump-Electric-Motor-OEM/183750900001?hash=item2ac8683921:g:8LEAAOSwZlZaBfz7>
-
-2019-04-04 16:12 = Thinking back on this... I think I was getting random 1020 values also. Keep in mind it could be the sensor board is randomly generating 1020 values. Or the pulsein command may have a problem and it might be generating the 1020 value. But, If it is truly random, and if it only occasionally happens, then you could just simply say if value equals 1020 then ignore it. But that won't work if the values happen a lot, or several in a row. Or keep a count of how many you ignore and if it is more than a preset number in a preset amount of time then declare an error. Didn't you mention that you have at least one of the two sensor modules. (the non-waterproof ones) I think those should be interchangeable. It would be interesting to see if they ever give the bad value. I have two of these sensors but I don't remember where they are.
-
-2019-04-04 16:17 = I got part of my frame painted. Maybe I will bring my mini tractor into tomorrow for the video meeting. And I want to discuss the Super Servo resolution. I'm not sure I am going to have enough resolution the way I have it mounted. I am only using about 10% of the travel. I may also switch over to the analog input instead of the R/C pulse input. But it may not be any better. But I played with the range pot inside of the servo and it didn't seem to work as I expected. So I don't know if the analog input works differently or not...
-
-2019-04-05 13:51 = That's a good idea, I 'll swap the faulty sensor and try it out. I'm convinced it's just one sensor, so that's positive. Haven't had the time to get back to it yet, hopefully over this weekend.
-
-2019-04-05 16:01 = B there in a minute. Just finishing a meeting
-
-2019-04-05 22:27 = <https://youtu.be/54w4P9o-diU>
 
 2019-04-06 14:59 = I think I have my measurements worked out for the AS5600 sensor. Now to implement....[![](https://files.slack.com/files-pri/T676UDNG3-FHRJQNXPZ/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHRJQNXPZ/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
 2019-04-06 18:00 = Too high. Need to adjust...[![](https://files.slack.com/files-pri/T676UDNG3-FHAJZELSF/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHAJZELSF/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-04-06 20:21 = Recording from the lawn tractor meeting:. <https://youtu.be/Rvwysy3LqmI>
-
-2019-04-06 22:04 = I am envious of your modeling and 3D printing skills.
-
-2019-04-07 12:11 = The setup is very fragile, but it appears on first test there is about a 100 degree measured rotation on my lawn tractor. Given the AS5600 measures in 10th?s of degrees that should offer about 1000 ticks/positions. Video: <https://1drv.ms/v/s!AlSRhxzgYnAlg6RTmZ8D2KfbGD-c3A> (may have to download the video file to watch it)
-
-2019-04-08 00:24 = Offline from the lawntractor I'm able to read the AS5600 from a basic Arduino.[![](https://files.slack.com/files-pri/T676UDNG3-FHB1MHWNP/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHB1MHWNP/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-04-09 22:57 = Over the last week, I have been troubleshooting an error in robot_localization. For some reason the navsat_transform the node that takes in your gps data and imu then outputs your local pose stopped working. Just found the problem. If there are any 'nan' values in your lat, long or alt data navsat_transform will not work. No error message it just doesn't give you local coordinates. It will publish your filtered gps position so it kind of works. This is what your gps topic needs to look like notice no "/" infront of gps in the frame_id: header: seq: 5346 stamp: secs: 1554850219 nsecs: 360130071 frame_id: "gps" status: status: 0 service: 1 latitude: 30.1242546667 longitude: -97.4300343333 altitude: 109.2 position_covariance: [0.3721, 0.0, 0.0, 0.0, 0.3721, 0.0, 0.0, 0.0, 1.4884] position_covariance_type: 1 I turned on the option to use RMC data hoping to get another measurement of heading. When I did that my gps data looked like this: header: seq: 5346 stamp: secs: 1554850219 nsecs: 360130071 frame_id: "gps" status: status: 0 service: 1 latitude: 30.1242546667 longitude: -97.4300343333 altitude: nan position_covariance: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] position_covariance_type: 1 As a general rule if your system stops working look at the last thing you changed. It took me a while to notice the difference so.....
-
-2019-04-10 22:32 = GPS hop test[![](https://files.slack.com/files-pri/T676UDNG3-FHF1CMR8T/straight.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHF1CMR8T/straight.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-04-10 22:33 = @ the ardusimple gps did okay today. I still haven't moved the gas tank lower and no hops.
-
-2019-04-10 22:42 = Sweet.
-
-2019-04-12 16:45 = So just after the meeting I found a power steering unit for $35 with some short cables. It says it will work with Saturn Ion, but I have Saturn Vue. I will probably end up removing the controller anyway so I ordered this one.
-
-2019-04-12 17:12 = Wow that is a great deal.
-
-2019-04-13 12:10 = Jeff, here is a new battery for your robot. 24V Lithium "Power Brick" in a watertight ammo box - <https://m.youtube.com/watch?v=UnEgH08S8G0>
-
-2019-04-13 12:59 = I want one. Actually I would like 2, that would get me to maybe 4kWh of capacity vs. 6, 8 volt lead acid batteries in my golf cart that maybe hold 3kWh...so much to do, so little time.:grinning:
-
-2019-04-13 14:45 = @ What's the procedure for submitting changes to the repo? I usually create a new branch, make the changes, there, submit a Pull Request on that branch, and then merge the branch into master when the change is accepted.
-
-2019-04-13 14:45 = I have a fix for the issue with starting rviz with the lawn tractor simulation - the launch file is missing "-d" in the rviz args.
-
-2019-04-13 14:50 = <https://github.com/ros-agriculture/ros_lawn_tractor/pull/7>
-
-2019-04-13 15:25 = Yes, that is perfect.
-
-2019-04-13 16:23 = The changes have been added to a new release. There is also a new docker container with range sensors and rviz fix.
 
 2019-04-13 23:18 = @ Hi Jeff, have you found an EPS that uses a 5 volt torque sensor. This guy is controlling his EPS with an arduino <https://electronics.stackexchange.com/questions/187506/controlling-electric-power-steering-using-an-arduino-to-emulate-torque-sensor>
 
-2019-04-14 00:59 = Little bit of progress. Installed platformio on the RPi; Flashed firmware to the Teensy 3.5 from RPi 3B while the RPi was connected to the internet remotely using Verizon Jetpack and Windows 10 laptop was VPNed in via ZeroTier VPN tunnel. Documentation is listed in Step 7 and Step 7.1.[![](https://files.slack.com/files-pri/T676UDNG3-FHJ3UUFMZ/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHJ3UUFMZ/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-04-14 01:00 = Haha over the air updates success!
-
-2019-04-14 01:00 = Super cool
-
-2019-04-14 01:03 = I've been having issues with the razor imu. Been working on a Ros driver for the tindie imu. Got it working today and it looks solid. Need to calibrate it on the tractor to see if it will work.
-
-2019-04-14 01:04 = Heading is painful.
-
-2019-04-14 01:37 = What did you connect your Tindie board to? Is it on a Teensy 3.2? I originally thought there would be almost no code on the "Arduino type" host board. But I was surprised how mush code there is.
 
 2019-04-14 02:25 = I have come to the conclusion that the Chevy type uses a transformer/phase type sensor. And the "Japanese" type has a voltage output. But the "Japanese" type that I ordered that I ordered from eBay did not come with a controller. When my Chevy type unit shows up I can see which methos it uses (since it should have a controller with it). I don't beleive the page that claims you can adjust the transformer type with potentiometers is correct. But again, I can put a scope on my Chevy type unit and see what is going on.
 
@@ -868,25 +555,6 @@ Edited up to 2019-01-15
 
 2019-04-14 12:58 = This is the driver <https://github.com/droter/em7180_imu/> Connect the em7180 to your Raspberry Pi For the RPi SDA and SCL should have external pull-up resistors (to 3.3V). (4.7 k) Hardware setup: EM7180 __________ RPi 3 3V3 _____________ 1 (3.3V) SDA _____________ 3 (SDA) SCL _____________ 5 (SCL) GND _____________ 9 GND INT _____________ ???
 
-2019-04-14 13:02 = On the desk, it looks great. Haven't calibrated or tested on the tractor yet.
-
-2019-04-14 14:22 = Warning the em7180_imu package is under active development. Still buggy and doesn't quite work.
-
-2019-04-14 23:50 = @ On my desktop ubuntu bionic system, with Docker version 18.09.5, I can run your Dockerfile from the master branch of the repo with release v0.3-alpha successfully, if I ignore start.sh and instead start the container from the command line and then execute rviz manually.
-
-2019-04-15 00:18 = Thanks for testing it out. Is there an error in the start.sh file? Did you build the container locally or pull from docker hub?
-
-2019-04-15 00:58 = I pulled from docker hub. I'm not sure if there is an error, but I didn't like the use of xhost and the extra complexity that adds.
-
-2019-04-15 00:59 = I just built a new image locally, with ROS Melodic. I want to see if that will run or use it to figure out which change between Kinetic and Melodic broke the simulation.
-
-2019-04-15 12:36 = Let's change the start.sh file. A couple of the goals with the container 1. Visualization from container (rviz). 2. Share local ros packages with container for testing and development. 3. Share usb for teleop with joystick. This was the first attempt at getting to milestone 4.3 on Al's plan <https://docs.google.com/spreadsheets/d/1JES0CGYjiFmQXKdtgvr0XBUH5w0qMadhWtDpELFurbQ/edit?usp=sharing>[![](https://drive.google.com/open?id=1JES0CGYjiFmQXKdtgvr0XBUH5w0qMadhWtDpELFurbQ)](https://drive.google.com/open?id=1JES0CGYjiFmQXKdtgvr0XBUH5w0qMadhWtDpELFurbQ)
-
-2019-04-16 16:57 = My status. I think I have a power steering unit in transit. That will be for my garden tractor. I ordered a Teensy 3.2 and a Teensy 3.5 from Adafruit. I ordered a Super Servo200 (for my garden tractor). The guy pulled a shipping SCAM (add $4 to get tracking info), I said no and he cancelled my order.
-
-2019-04-17 01:06 = Was $4 tracking charge for the SuperServo? Can you share his name?
-
-2019-04-17 01:11 = It was this guy: top_rc <https://www.ebay.com/itm/303070124744?ul_noapp=true>
 
 2019-04-17 20:13 = Who?s in charge of Mooseproofing?[![](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
