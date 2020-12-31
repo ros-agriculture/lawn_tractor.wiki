@@ -1,8 +1,10 @@
 Safe Servo Steering Speed Sensors Subjects from Slack 2018-2019 Archive.
 
-Edited up to 
+Featured Content:
+
 2019-04-17 20:13 = Who?s in charge of Mooseproofing?[![](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FHN6LQ551/impracticalgentleislandwhistler-size_restricted.gif?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
+Note: In the below messages, which are in chronological order, I attempted to edit out banter, meeting notes, etc...  If one desires more context, the complete 2018-2019 archive is at https://github.com/ros-agriculture/lawn_tractor/wiki/40_Lawn_Tractor_Slack_7-15-2018_to_10-1-2019
 
 
 2018-07-13 18:05 = Here is a variable speed library for servo motors. Haven't tried it yet <https://github.com/netlabtoolkit/VarSpeedServo>
@@ -560,15 +562,6 @@ Edited up to
 
 2019-04-19 15:31 = Too funny. What sensor is available to signal, "I'm under attack!"?
 
-2019-04-19 17:04 = Notes from the lawn tractor meeting: 11:03:55 From Al : <https://www.amazon.com/Hobart-500559-Handler-Welder-115V/dp/B009X43F38?psc=1&SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-d-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B009X43F38> 11:15:49 From Sohin Shah : Talk on robot_localization: <https://vimeo.com/142624091> 11:31:37 From Sohin Shah : Google Tests: <https://github.com/google/googletest/blob/master/googletest/docs/primer.md> 11:32:39 From Sohin Shah : Introduction to Google Test and CMake - YouTube <https://www.youtube.com/watch?v=Lp1ifh9TuFI> 11:33:12 From Matt Droter : Four ways to unit test ros nodes <http://www.theconstructsim.com/ros-5-mins-055-four-different-ways-testing-ros-python-code/> 11:34:02 From Matt Droter : <http://wiki.ros.org/Quality/Tutorials/UnitTesting> 11:37:17 From Matt Droter : RTK GPS <https://www.ardusimple.com/> 11:41:34 From Matt Droter : Survey gps antenna - <https://www.ebay.com/itm/CORS-RTK-GNSS-Survey-Antenna-high-gain-measurement-GNSS-GPS-GLONASS-BDS/253786590956?hash=item3b16dc0eec:g:p8sAAOSwu7hbNoe0> 11:45:47 From Sohin Shah : Reach RS2: <https://store.emlid.com/product/reachrs2/> 11:51:43 From Al : try this: <https://drive.google.com/open?id=19LhkZiNeAoyKZX2OiOa8pUr3p2K_fKfV> 11:59:43 From Jeff Sampson : AgOpenGPS meetings: <https://www.youtube.com/results?search_query=agopen+gps+meeting>
-
-2019-04-19 19:47 = Recording from the lawn tractor meeting: <https://youtu.be/1g_RNiwslh8>
-
-2019-04-20 04:56 = I meant to ask a couple of questions in the meeting today. Has anybody noticed what the microcontroller is in the Super Servo? Has anybody noticed what they are using for a position sensor in the Super Servo? It may be handy to read the angle sensor that is in the Super Servo.
-
-2019-04-20 13:30 = Unfortunately not.
-
-2019-04-22 17:52 = The Super Servo200 may not be available anymore. I already complained about my first order, he canceled my order and made up a story about it not working. The second order (a few days ago) was simply cancelled with a note about out of stock. The one I ordered last night generated a response of "out of stock, do you want the 300kg servo?". I said I will take the 300kg servo if it is the same price. We will see...
 
 2019-04-22 19:02 = Another localization package: <https://github.com/locusrobotics/fuse>
 
@@ -578,17 +571,6 @@ Edited up to
 
 2019-04-23 22:31 = I ordered ( from Ebay) an electric power steering unit salvaged from a 2005 Chevy Cobalt. The Ebay photo shows it with an attached controller, so I figure there will be an output device in there if I just wanted to make a servo motor out of it. In a different application, (not robotic) I already have a 2007 Saturn Vue EPS with the Electronic Control Box from Portugal, so I?m curious how similar it might be. No other hardware came with this 2005 unit, it?s a $50 gamble to see if it an be hacked. When I bought the 2007 from my local junkyard, I made sure to get all of the electrical connectors as well as both shafts, the shafts are nice to have for having the correct splines to connect to the unit. The local junkyard sold the 2007 EPS with everything attached for $80.
 
-2019-04-24 23:16 = I just now tried my dual antenna GNSS system with moving baseline in the parking lot at work. It works better here that it does at home. Still not perfect. I can't show any videos because I don't how to record them. Does anybody have a suggestion to record my desktop in Windows 7?
-
-2019-04-25 02:35 = i know how to do it in windows 10...
-
-2019-04-25 03:50 = it is called Game Bar - maybe they have a version for windows 10
-
-2019-04-25 20:35 = It doesn't look like Game Bar is available for Windows 7. I found another free program, but the website looked fishy. So I am still looking. Maybe I will look at VLC again... It looks like it will work but it seems like a lot of effort.
-
-2019-04-26 06:23 = Not sure if it helps...you could remote desktop to your win7 and do the recording through that..maybe with a virtual box or so..
-
-2019-04-26 14:52 = That's a good idea. But it is going in the wrong direction of complexity.
 
 2019-04-26 15:21 = I just now went through a VLC tutorial again. If you follow it exactly it works. Its not obvious and it is quite tedious, but I think I have it mastered. I used this tutorial: <https://www.youtube.com/watch?v=w7KW3PtUWJc> I also noticed that if you have dual screen that it records both. I had to unplug the second monitor to prevent it from recording. Now I will have to try recording GNSS videos...
 
@@ -632,21 +614,6 @@ Edited up to
 
 2019-04-27 08:19 = I forgot to include the link to the ArduSimple page: <https://www.ardusimple.com/simplertk2b/>
 
-2019-04-27 09:46 = Yes it looks great :+1:
-
-2019-04-27 09:46 = I will try it
-
-2019-04-27 09:49 = I don?t know if 3dr isn?t illegal in France. The power of the emissions looks too high on this kind of frequencies. I think that?s why either farnell or mouser don?t sell it
-
-2019-04-27 09:54 = Thank you !
-
-2019-04-27 17:08 = I think it depends. I think in the US you are supposed to use 915Mhz, I think in Europe you are supposed to use 433Mhz. But you should check the rules before you buy something.
-
-2019-04-27 17:16 = @ has a pair of the ArduSimple boards with the medium range radios. I bought a single ArduSimple board with no radio since I was going to use public CORS correction data. Since I have a second board arriving Monday to try moving baseline, I would be in a position to try my 3DR radios to transfer correction data. The moving baseline just requires wires between two boards.
-
-2019-04-27 17:41 = Ok, I will try Xbee and Lora and gonna tell you
-
-2019-04-27 17:54 = Recording from the lawn tractor meeting: <https://youtu.be/6xANfApnpDA>
 
 2019-04-29 11:04 = My status is I have the motor and magnetic sensor mounted. I have passed a "hello world" message from the Teensy to RPi and echoed the rostopic publishing the message via PuTTy on my laptop connected on another network.[![](https://files.slack.com/files-pri/T676UDNG3-FJ8HR3C76/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ8HR3C76/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -658,11 +625,6 @@ Edited up to
 
 2019-04-29 17:40 = I got some more construction done. I added a roll bar, shelf for the electronics and the side panels. The side panels are to support the shelf and provide space for advertising. I painted the pieces but they need to dry. I will remove the extra Cytron controller from the plastic box. I may use the space for a Raspberry Pi 3B.[![](https://files.slack.com/files-pri/T676UDNG3-FJ9FYR5GV/dscn0486.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ9FYR5GV/dscn0486.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-04-30 00:41 = Are you launching the rosserial_python node connection to the teensy from a roslaunch file or from the command line?
-
-2019-04-30 00:42 = Sometimes I get that error when I try to connect to the teensy from the command line if there is already an active connection from a launch file on startup.
-
-2019-04-30 21:50 = I have never used an open flame to start a recalcitrant diesel engine. I have, however, used a turkey baster to squirt in raw fuel and a heat gun to blow hot air.
 
 2019-04-30 22:40 = Here is a video on the Blue Pill board: <https://www.youtube.com/watch?v=EaZuKRSvwdo> He says it is supported by the Arduino IDE. And he is programming it through a serial port and he didn't use the external programming module. I don't know if this board offers any advantages over, say, a Tennsy 3.2 or 3.5 board. Other than it is real cheap.
 
@@ -672,37 +634,9 @@ Edited up to
 
 2019-05-03 12:23 = I needed to put pull-up resistors on my Teensy and as things go I decided to make the Teensy removable from a protoboard and use different screw terminal blocks. Not done, but we can discuss on the call today at Noon (ET).[![](https://files.slack.com/files-pri/T676UDNG3-FJ762GV89/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ762GV89/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-05-04 00:12 = Notes from the lawn tractor meeting: 00:14:35 Matt Droter: Sending ROS commands from command line <http://wiki.ros.org/rostopic#rostopic_pub> 00:18:50 Matt Droter: I2C on Teensy 00:20:43 Matt Droter: Protoboards 00:25:31 Matt Droter: <https://www.amazon.com/dp/B07G243C86/ref=sspa_dk_detail_8?psc=1&pd_rd_i=B07G243C86&pd_rd_w=9p5Cu&pf_rd_p=46cdcfa7-b302-4268-b799-8f7d8cb5008b&pd_rd_wg=DKFwQ&pf_rd_r=FP2H8TGSRGT1HX6MYQYT&pd_rd_r=5c49eace-6dbf-11e9-b405-2b8235588d13> 00:29:08 Matt Droter: 16 Channel PWM - <https://www.ebay.com/itm/PCA9685-16-Channel-12-bit-PWM-Servo-motor-Driver-I2C-Module-For-Servo-Arduino-US/222487276915?epid=16020431891&hash=item33cd466d73:g:gsIAAOSwls5Y6xXj> 00:37:34 Jeff Sampson: <https://www.youtube.com/watch?v=OnWolLQSZic> 00:41:22 Matt Droter: The Combine Forum <https://www.thecombineforum.com/> 00:43:37 Jeff Sampson: <https://www.youtube.com/watch?v=W1JhgKakhBE>
-
-2019-05-04 00:33 = Recording from the lawn tractor meeting: <https://youtu.be/sWQ6SLpU6Ts>
-
-2019-05-04 17:13 = @ Can I get some resistor sizing advice? When I have an ~8inch wire between the Teensy and the I2C angle sensor, it works fine. Btw, I am using a 4.7K resistor on SDA and SCL pins. When I connect the sensor using the ~48inch line I only get high values passed. I also tried 2.2K resistors. Still high values being read. Can you offer guidance on a guesstimate or process I should use to get my pull-up resistor value figured out? I think I am going to load the other wire library and see how to slow down the bus.
-
-2019-05-04 20:42 = It doesn't really sound like a resistor problem. I would check the connections. You possibly have a bad connection somewhere in the 48" cable. If you have an ohmmeter you could check each wire for continuity. Or maybe you have a couple of wires swapped.
-
-2019-05-04 23:26 = Gas tank[![](https://files.slack.com/files-pri/T676UDNG3-FJ33M3NV8/img_20190504_182310.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ33M3NV8/img_20190504_182310.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-05-04 23:28 = Ran into some issues with moving the gas tank. I dropped it down onto the frame and added a 2.5 psi electric gas pump. The pressure was too high and gas was starting to come out of the muffler. I removed the gas pump and I can run with a full take for a while.
-
-2019-05-04 23:29 = I also painted the gas tank black and left a small section so I can see how full the gas is. That doesn't work. There isn't enough light to see the level.
-
-2019-05-04 23:31 = Notice the holes drilled in the plastic up front. Next upgrade are the ultrasonic sensors.
 
 2019-05-05 01:50 = [It just deleted all of my text. Abbreviated second attempt.][![](https://files.slack.com/files-pri/T676UDNG3-FJEFR9EDT/dscn0505.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJEFR9EDT/dscn0505.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-05-05 01:51 = It fits in the back of my car. The plastic box is screwed down. I added more bling, the license plate and warning sign.
-
-2019-05-05 01:54 = I may attempt to remove the (now) redundant power driver board and see if I can get a Raspberry Pi to fit in that space. I know it will fit but I may not be able to get to all of the connectors. Maybe I can do that tonight.
-
-2019-05-05 04:36 = I got my electronics box modified. I removed the extra power driver board. Then I moved the processor board over for more room. Then I put the Raspberry Pi in the corner. I think I can get to all of the connectors and the SDFlash card if I need to.[![](https://files.slack.com/files-pri/T676UDNG3-FJE20BZEY/beforeafter.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJE20BZEY/beforeafter.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-05-05 15:14 = Created another 48" cable for desk checking. Same problem. Reduced the cable length on lawn tractor to maybe 12". Periodically I'm getting a high value, but I think I'm stable enough to use as input. Next step is to use as input to the motor controller. My hard left to hard right is about 1300 points (i.e. 350 - 1650)
-
-2019-05-06 04:29 = I wasted all afternoon and all night trying to get my PWM boards to work. After hours I realized that I had a 20 instead of a 0X20. Then I finally got some small LEDs to light up. I programmed 6 channels and had them cycling up and down. But it appeared they would strop cycling after a short while. I tried slowing down the loop but it still seemed to lock up. I slowed it down again and it still quit after about the same amount of time. Out of desperation I told it to just update one channel instead of all 6. Now it continues to run. That is going to take me awhile to track down... I do have a second board to compare against. And I shouldn't be powering all of this from the USB port on my laptop.
-
-2019-05-06 04:49 = Haha...That will get you...But a pain to find....Had a similar issue on something else I was working on earlier this year...ha
-
-2019-05-07 01:56 = I have the PWM board working reliably. I was pointing to the first channel and pounding out 25 bytes with auto-increment (4 bytes per channel). I now point to the first channel and send 5 bytes. Then point to the second channel and send out another 5 bytes and so forth. It seems to be running without locking up. I still don't know why it won't work the original way.On to servo control.
 
 2019-05-07 02:13 = I uploaded a couple of .cpp programs to run on the Teensy to test the AS5600 magnetic rotation sensor. I have desk checked both and tested on my lawn tractor without the steering motor power being on. I'll make that final test with more sleep. One program publishes the angle on a ros topic. The other takes a hardcoded position and moves the steering to that position. <https://drive.google.com/open?id=1lSRyP-KepZ7GlOLQVzvLeYqy869oS7rH>
 
@@ -712,9 +646,6 @@ Edited up to
 
 2019-05-08 22:02 = Here is another one: <https://www.youtube.com/watch?v=SXrEOufWUqs>
 
-2019-05-10 17:03 = Notes from the lawn tractor meeting: 11:31:04 From Sohin Shah : Is it this one? Ardusimple: <https://www.ardusimple.com/product/simplertk2b-basic-starter-kit-ip65/> 11:32:18 From Jeff Sampson : ArduSimple F9P with antenna: <https://www.ardusimple.com/product-launch-basic-starter-kit-ip67-at-199e-unit-for-limited-time/> 11:49:24 From Sohin Shah : <https://www.boost.org/doc/libs/1_69_0/libs/polygon/doc/index.htm> 11:55:44 From Matt Droter : <https://github.com/larics/pure_pursuit/>
-
-2019-05-10 19:00 = Recording from the lawn tractor meeting: <https://youtu.be/8b4LzAj6mko>
 
 2019-05-10 19:37 = Has anybody used the ESP32 chips? I am going to stop at Microcenter and see if they have this one in stock: <https://www.microcenter.com/search/search_results.aspx?N=4294822457+4294819101&Ntt=huzzah32> I think this is the same one the guy used for his dual F9P heading system. It may be possible to just compile it on any random Arduino, but it may be quicker to use the same board.
 
@@ -722,27 +653,6 @@ Edited up to
 
 2019-05-12 01:46 = @ can brag that he has two AS5600 sensors on his garden tractor. The Super Servo200 also has one. And notice the MOSFETs aren't adequately covered with thermal compound.[![](https://files.slack.com/files-pri/T676UDNG3-FJ9GT20SX/ss200_back.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ9GT20SX/ss200_back.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-05-12 01:48 = Before I put it back together I rubbed my finger on the heatsink and smeared all 4 MOSFETs with thermal compound.[![](https://files.slack.com/files-pri/T676UDNG3-FJ9HJAZH8/smeared_mosfets.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJ9HJAZH8/smeared_mosfets.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-05-12 02:00 = I have my new ESP32 board running the blink program. Now I have to remember how to install somebody's code from github.
-
-2019-05-12 18:23 = @ For the transmission control at neutral, do you remember what your Super Servo is set at? I need to measure the control shaft between the servo and transmission. As I recall the reverse requires less distance than forward.
-
-2019-05-12 18:26 = Yes, the reverse is about .5 inches and forward is 1.5. I mounted my servo then found the number when the wheels engaged. There is a little bit of slack around neutral. It would be helpful if you had a way to adjust the length of the control shaft.
-
-2019-05-12 18:29 = My neutral position is 1550. This really depends on where you set the limit potentiometer (I have mine set to 180 degrees), and where you mount the control shaft to the servo. // Transmission Neutral Safe Position #define transCenter 1550
-
-2019-05-12 18:29 = <https://gist.github.com/droter/50cd4e0affc4a6071945a8c68b975629#file-servo_fail_safe-ino>
-
-2019-05-12 18:33 = The length of the bracket on the Servo is about 80mm from the shaft center. The .5 and 1.5" will help me figure this out. Thanks.
-
-2019-05-12 18:36 = I'm not up to speed on the limit potentiometer. I'll need to do some research on that.
-
-2019-05-16 22:08 = Is anybody going to be on for the Zoom lawn tractor meeting tomorrow? (May 17th) I guess it is easy for me to check. Just put on my headphones and click the link. I'll be at my desk anyway.
-
-2019-05-17 12:38 = Planning on it. Not sure about the schedule today at the AgBot challenge.
-
-2019-05-18 12:37 = Recording from the lawn tractor meeting: <https://youtu.be/4E3qxRKsR4A>
 
 2019-05-20 11:13 = Blue items are done. Need to do the solder work and remount the servo to test on lawn tractor.[![](https://files.slack.com/files-pri/T676UDNG3-FJN1K7MND/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJN1K7MND/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -750,119 +660,31 @@ Edited up to
 
 2019-05-22 15:03 = I have done PC boards. I have used Eagle, but it is a real pain. People recommend Kicad. I get my boards from China. They are getting real cheap. Something like 10 boards for $4. Let me check... Here is a picture and here is a link: <https://www.seeedstudio.com/fusion_pcb.html>[![](https://files.slack.com/files-pri/T676UDNG3-FJKJXGM35/2019-05-22_10_00_08-seeed_studio_bazaar__the_iot_hardware_enabler..png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJKJXGM35/2019-05-22_10_00_08-seeed_studio_bazaar__the_iot_hardware_enabler..png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-05-22 15:12 = But keep in mind. Before you start designing a board you have to know what the final design is. Or you can add "options" to the board. You either populate the parts, or not. And you can have more that one board. One for motor control, one for GPS, one for sonar... Just something to start thinking about...
-
-2019-05-24 13:51 = I won't be there for the meeting today, so don't wait on me.
-
-2019-05-24 17:09 = Notes from the lawn tractor meeting: 11:10:41 From Matt Droter : <https://github.com/ros-agriculture/ros_lawn_tractor/projects/1> 11:13:44 From Sohin Shah : <https://github.com/RobotWebTools/roslibjs> 11:14:39 From Matt Droter : <https://github.com/pantor/ros-control-center> 11:17:25 From Sohin Shah : <http://wiki.ros.org/wviz> 11:22:39 From Sohin Shah : <https://www.flitetest.com/> 11:36:03 From Sohin Shah : <http://cppcast.com/> 11:41:03 From Sohin Shah : <https://www.jetbrains.com/clion/?fromMenu> 11:44:31 From Sohin Shah : <https://vimeo.com/293623186> 11:44:49 From Sohin Shah : ROSCon 2018 Deterministic reversible debugging of ROS nodes with Mozilla rr 11:45:01 From Matt Droter : ROS debugger in VS Code <https://github.com/weihangChen/ros_debug_vscode/blob/master/README.m>
 
 2019-05-25 23:19 = Tip for bypassing seat switch - remove metal piece by pushing it up; Jump yellow wires together; Jump green wires together. Lawn tractor will start with OEM starter if you hold down the brake safety switch.[![](https://files.slack.com/files-pri/T676UDNG3-FJZPPG0BE/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FJZPPG0BE/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-05-26 14:22 = Great find Al, I couldn't get mine to work.
-
-2019-05-28 18:10 = Is there a recording of Friday's meeting?
-
-2019-05-28 19:23 = No recording this week. We will be back this Friday at noon EST.
-
-2019-05-31 16:51 = Notes from the lawn tractor meeting: 10:59:52 From Al Jones : <https://www.youtube.com/watch?v=fVRjfk-W4HA> 11:05:20 From Matt Droter : <https://docs.google.com/document/d/1GtkWAiKgYGHHWXo0pI5weestXQUC_RfM28vOE4j146s/edit> 11:08:15 From Al Jones : <https://www.ardusimple.com/product-launch-simplertk2blite-rtk-heading-made-simple-in-only-8-grams/> 11:15:03 From Sohin Shah : PPM vs %: <https://www.co2meter.com/blogs/news/56788737-co2-sensor-range-compared> TLDR: ppm works for indoor/outdoor use 11:22:19 From Matt Droter : GPS Heading from Ublox F9P 11:33:09 From Jeff Sampson : Video of Greenzie presentation: <https://www.youtube.com/watch?v=JNPvUhtdBgU> 11:33:14 From Sohin Shah : Podcast:<http://cppcast.com/> 11:38:12 From Matt Droter : Web camera <https://www.amazon.com/Logitech-Widescreen-Calling-Recording-Desktop/dp/B006JH8T3S> 11:39:36 From Sohin Shah : CSI Cameras for Jetson: <http://petermoran.org/csi-cameras-on-tx2/#where-to-get-csi-cameras-for-jetson-devices> 11:40:05 From Matt Droter : Weather proof camera from FarmBot <https://farm.bot/products/camera> 11:43:14 From Matt Droter : Example dataset from camera <https://github.com/rje1974/herbar.io/tree/master/Datos> 11:43:59 From Sohin Shah : Some more info C++ 20: <https://herbsutter.com/category/c/>
-
-2019-06-01 14:06 = Recording from the lawn tractor meeting: <https://youtu.be/0jLRYpzi4N8>
-
-2019-06-03 13:55 = I got some of my main power wiring done this weekend. I added a fuse, battery disconnect switch, fuse block and bus bar for ground. I had it on a table with the 30 lb battery installed. I tested the steering and it doesn't seem to have adequate torque. If I am moving forward it would probably be adequate. Next I will try switching from a 12V system to a 24V power system to see if that improves it.
-
-2019-06-03 17:18 = I tested controlling the SuperServo this weekend (software added here: <https://drive.google.com/open?id=1nbOcpiNXdP3RHp7nlieUDrc5kAtMV30Y>) Desk checks worked fine. On the tractor the servo acted like there was noise on the signal line. I removed the servo and will do more desk checking. I also ordered a suitcase scale from Amazon to test how much torque I'm getting. At the moment I'm thinking I've smoked something.
-
-2019-06-03 18:11 = Has anybody measured actual current draw on either the power steering motors or the Super Servo200? I will measure my Super Servo200 that I am using for steering. (PS: Don't blow up a meter trying to measure it.)
-
-2019-06-03 20:23 = I haven't measured it directly but I am running 15 amp fuses on both power lines to the motors. Haven't blown one yet.
-
-2019-06-04 00:10 = I got home and took out the big battery. I assumed the two small ones would fit in the same spot... They won't. I don't think I have any chance of making them fit without rebuilding the frame. But, I wired them up as a 24V battery to try it. The steering seems to be faster. But it is still sluggish at one end. And that happens to be the full rotation of the pot. So it might just be that the range pot inside of the servo is doing something I don't expect. Or maybe I just need to readjust the centering. So I put the big battery back in. It should be drivable until I get real ambitious and do some serious experiments.
-
-2019-06-04 00:14 = @ Don't burn up your motor or power drivers by stalling the motor for more than an instant. And Kyler said he stripped a gear inside the Super Sevo. So that is another danger if you ask it to do to much.
-
-2019-06-05 13:52 = Thank you to @ for a quick meeting and brainstorming session on our control for Greenzie?s retrofit kit for mowers to add autonomous functionality. Great suggestions, and experience, and we are excited to implement several ideas he had! We would love to present on our progress using ROS to retrofit existing lawnmowers with robotics at a tuesday night meeting soon!
-
-2019-06-05 13:57 = I'm very curious to know about the coverage planner and how you're dealing with holes if you could also include that in the presentation. Thanks!
-
-2019-06-05 14:03 = Hi @ you bet. How does next Tuesday work? (Jun 11)
-
-2019-06-05 19:19 = responding via DM!
-
-2019-06-07 16:03 = PCB for ultrasonics. I switched to EAGLE which is now a part of the Autodesk suite. [![](https://files.slack.com/files-pri/T676UDNG3-FKE94SHHC/ultrasonics.zip?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKE94SHHC/ultrasonics.zip?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-06-07 16:48 = Notes from the lawn tractor meeting: 10:58:12 From Matt Droter : HAROS <https://git-afsantos.github.io/haros/#dashboard> 10:58:49 From Matt Droter : HAROS - <https://github.com/git-afsantos/haros> 11:34:39 From Matt Droter : <https://www.te.com/usa-en/product-EEC-325X4B.html?te_bu=Cor&te_type=srch&te_campaign=ggl_usa_sg-fy18-feed-4&elqCampaignId=29666&mkwid=sRaBDuLa3%7Cpcrid%7C264778977089%7Cpkw%7C%7Cpmt%7C%7Cpdv%7Cc%7Cslid%7C%7C%7Cpgrid%7C59861068692%7Cptaid%7Cpla-297612067635%7C&gclid=CMPn3r7l1-ICFUjWwAod9qcDug> 11:42:16 From Matt Droter : BEC - <https://www.amazon.com/Ship-Hobbywing-Switch-mode-UBEC-Lowest/dp/B008ZNWOYY/ref=asc_df_B008ZNWOYY/?tag=hyprod-20&linkCode=df0&hvadid=312112109274&hvpos=1o1&hvnetw=g&hvrand=11901894225548563385&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1026481&hvtargid=pla-570687881657&psc=1> 11:43:33 From Jeff Sampson : <http://www.mini-box.com/DCDC-USB-200> 11:44:41 From Sohin Shah : <https://www.amazon.com/dp/B01M03288J/ref=cm_sw_r_oth_api_i_UqP-Cb864ZADY> 11:44:55 From Sohin Shah : 12 to 5 DC-DC converter
-
-2019-06-07 18:41 = Recording from the lawn tractor meeting: <https://youtu.be/Lwd8GMLVjTk>
-
-2019-06-08 15:07 = What do you think about adding a power supply to the board? <https://www.ebay.com/itm/LM2596S-1-5V-30V-DC-DC-Converter-Step-Down-Module-Power-Supply-WE/192880895985?_trkparms=aid%3D555018%26algo%3DPL.SIM%26ao%3D1%26asc%3D58655%26meid%3D065f8bf991f246bbb38199adfc61bbf1%26pid%3D100005%26rk%3D1%26rkt%3D12%26sd%3D152762604546%26itm%3D192880895985&_trksid=p2047675.c100005.m1851>
-
-2019-06-08 23:38 = I got my lawn mower out this weekend. It still runs and it started with the battery that I bought last year. The carburetor stills needs cleaned out. The blades need sharpened. The front tires still won't hold air. I mowed the yard at the end of the block and it worked.
-
-2019-06-09 00:27 = Help for that tire. It works great. <https://shop.slime.com/collections/prevent-and-repair-tire-sealant>
-
-2019-06-09 15:51 = @ @
-
-2019-06-09 15:51 = has joined #lawntractor
-
-2019-06-09 15:51 = has joined #lawntractor
-
-2019-06-09 16:40 = It's nice to have voltage input flexibility
-
-2019-06-09 16:41 = I've added it and made the board smaller: <https://github.com/ros-agriculture/lawn_tractor/commit/3de4aa70fa31c1961a5fd00d61481d3ad24b22c3>
-
-2019-06-10 12:27 = @ Hi Michael, this is the Lawn Tractor channel. We have a meeting at noon EST on Fridays at <http://meet.ros-a.org>
-
-2019-06-10 12:27 = has joined #lawntractor
 
 2019-06-11 14:51 = EPS as a servo alternative: Materials list, so far: 2005 Chevy Colbalt EPS unit, (this is the "black box" cover over the control module )for $50 on Ebay, Hall effect angle sensor (<https://www.ebay.com/itm/Hall-angle-sensor-0-360-degrees-0-5V-output-full-circle-no-dead-12bit/172404191434?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649>) under $20, Arduino Uno clone, about $5 on Ebay, and a Cytron 30A Bi-directional DC Motor Driver, 5v-30v, 80A peak, $36 from Amozon. While researching EPS units, this is the best document I ran across for this type of unit, and it has a good explanation on how a two coil torque sensor works (page 14) <https://pdfs.semanticscholar.org/854d/e4576e282b9abf8649302ff8cdfe044cf4f3.pdf> . This is an unconfirmed observation regarding this application, but the torque sensor wiring is just two coils, each with one blue and one white wire, and ohm out at 5.8 ohms each. The micro controller sends each coil a fixed amplitude AC signal, and the torque tube twists the relationship of the magnetic induction between the coils to give a difference in the voltage or phase shift that is converted within the micro controller as a torque signal. To me, that seems like a challenging task for an Arduino to handle, but maybe someone with some better EE skills can figure it out. The torque sensor might be applicable if it's desired to actually utilize the unit as an EPS that could be manually steered, as well as digitally controlled.
 
 2019-06-11 16:39 = Did you have any issues getting the Hall sensor from China? (Tarrifs?) I looked on eBay and found these: <https://www.ebay.com/itm/Vishay-Industrial-Servo-Mount-Hall-Effect-Sensor-in-Size-09-22-2-mm-151-HE/132728346720?_trkparms=aid%3D555018%26algo%3DPL.SIM%26ao%3D1%26asc%3D20190212102350%26meid%3D7e63862442c84e148554602ae0fccade%26pid%3D100012%26rk%3D1%26rkt%3D12%26sd%3D293096396535%26itm%3D132728346720&_trksid=p2047675.c100012.m1985> - The "9" in the part number "151HE1A9TA2Z130001" indicates "user specified angle" as opposed to 90 or 180 or 270 or 360. So I will be surprised when I get them .
 
-2019-06-11 16:40 = I had not seen that PDF on the steering system. That is a better description of the torque sensor than I had seen before. It may be helpful.
-
-2019-06-11 16:40 = I think the EPS that I got is the same one you have.
-
-2019-06-11 16:43 = Using the torque sensor to create your own manual steering seems easier than what I wanted to do. I wanted to get the existing controller to run the steering unit. Then fake out a torque sensor signal to make it steer. That seemed quite hard.
-
-2019-06-11 17:17 = The Hall Angle Sensor was ordered on May 23, arrived June 8 with no shipping issues. (I have never had any issues with small China orders, but never have tried larger items from China.)
-
-2019-06-11 17:22 = I ran across a spec sheet on similar EPS models with 2-wire DC motors, they were rated 81 ft.lbs of torque, and maximum amp draw of 80 A. I run my small MiniSprint EPS with a 75 A fuse and has had no issues blowing the fuse.
-
-2019-06-11 17:39 = Did your hall sensor come with the bracket? They don't mention it in the eBay posting. I found another posting that shows it comes with the bracket.
-
-2019-06-11 17:40 = The bracket did come with it, and as you say, it was not in the listing.
-
-2019-06-11 17:41 = I put 5v to it this morning, it seems to work smoothly, however the output is also proportional to the input (if there is any variation on that)
 
 2019-06-11 17:44 = After looking at those hall sensors I see linear sensors turning up. I'll have to keep an eye on those. <https://www.ebay.com/itm/KTC-50-800MM-Linear-Displacement-Sensor-Position-Transducer-Scale-Injection/123769568420?_trkparms=aid%3D888008%26algo%3DDISC.CARDS%26ao%3D1%26asc%3D20140109134348%26meid%3D74fad6fc9731462880e507afe8094c77%26pid%3D100042%26rk%3D1%26rkt%3D1%26sd%3D172404191434%26itm%3D123769568420&_trksid=p5713.c100042.m2062>
 
-2019-06-11 17:47 = The reason I asked about shipping problems... I haven't had problems, yet... But after Al got screwed I keep asking to head off problems.
-
-2019-06-11 17:48 = And the reason I asked about a mounting bracket is because it is easier to use an existing bracket as a template to drill holes if not using the bracket. And there might be a case to go ahead and use the bracket as-is.
-
-2019-06-11 17:51 = Its nice to have mounting options! I thought I remembered seeing some dimensions on the mounting holes, but cannot find them, now.
 
 2019-06-11 23:30 = For future reference, I was able to find the LM2596S board file for eagle on the diy-modules website. Here's the link: <https://www.diymodules.org/eagle>
 
 2019-06-11 23:57 = <https://www.imaging.org/site/IST/Conferences/EI/EI_2020/Conference/WFA.aspx>
 
-2019-06-11 23:58 = Great conference with interesting topics
-
 2019-06-12 03:01 = My new wheel encoder mount.[![](https://files.slack.com/files-pri/T676UDNG3-FKJFTMYAJ/wheel_encoder.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKJFTMYAJ/wheel_encoder.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
 2019-06-13 13:48 = Electric Power Steering as a Servo Alternative: More info, after many hours of searching, I found this site that has components for the Koyo EPS found on many GM and Saturn cars. They sell the power connector, the spline adapters, as well as complete EPS kits that include an aftermarket control module. (unconfirmed note: I did not see that the after market controller would take any digital information for computer control) They have a short video on an EPS unit running on their test bench, with amp draw. This video says the EPS can draw 50A at 14V. Their controller will limit the current if the motor is bumped against a stop. That's a feature that might be a good idea to incorporate into software for this project. Test bench video link: <https://youtu.be/F6tgqnbAx3U> Here's their home page link <https://www.epowersteering.com/index.html>
 
-2019-06-14 16:48 = Notes from the lawn tractor meeting: 11:07:05 From Al Jones : putting bootloader on stm32 <https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Flashing-Bootloader-for-BluePill-Boards> 11:12:48 From Matt Droter : Tutorial for proximity sensor <https://youtu.be/X46IvMFlyTo> 11:14:46 From Jeff Sampson : Prox sensors: <https://www.mpja.com/Proximity-Sensor-Inductive-PNP-NO-Output-LJ12A3-4-Z_BY/productinfo/30306+HD> 11:15:12 From Jeff Sampson : <https://www.mpja.com/Proximity-Sensor-Inductive-NPN-NO-Output-LJ12A3-4-Z_BX/productinfo/32086+HD> 11:27:23 From Matt Droter : Voltage divider - <https://learn.sparkfun.com/tutorials/voltage-dividers/all> 11:30:02 From Matt Droter : ROS ntrip to rtcm topic <https://github.com/tilk/ntrip_ros>
-
-2019-06-15 12:26 = Recording from the lawn tractor meeting: <https://youtu.be/A2IJYE9OfqA>
 
 2019-06-15 18:21 = Working on circuit for the proximity sensor (odometry input) using STM32. If anyone sees an issue before I smoke something let me know. (Updated diagram in the thread with models and new values for resistors.)[![](https://files.slack.com/files-pri/T676UDNG3-FKN63GZFH/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKN63GZFH/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
 2019-06-15 18:24 = What is this?[![](https://files.slack.com/files-pri/T676UDNG3-FKKRZDW9J/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKKRZDW9J/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-06-15 18:31 = That is an Oak/Grigsby 128 line quadrature encoder. PN: 800N128-000-0-0 I bought a bunch of these at a local surplus store. I think they were there because the cable soldered on is too stiff. At least one of them has a bad connection, I think due to flexing the cable. I will unsolder that cable and solder on one that is more flexible. I used this one since it has a 1/4" shaft and is built just a poteniometer. So it was real easy to mount.
-
-2019-06-15 18:48 = What is the part number on the sensor? What is that small board? A boost regulator? Do you plan to power it through the USB connector?
 
 2019-06-15 20:30 = sensor: Proximity Switch; Model : LJ18A3-8-Z/BX; small board: Pololu 12V Step-Up Voltage Regulator U3V12F12; Re: power via usb, yes. That is the hope.
 
@@ -908,15 +730,6 @@ Edited up to
 
 2019-06-17 15:40 = EPS as a servo alternative project: torque test. <https://youtu.be/44ISMaNA7kQ> The torque arm is 17-5/16" long so multiply the scale reading by 1.4427 to get ft.lbs. of torque.
 
-2019-06-17 15:43 = Looks great Jeff! You are a true craftsman ++++
-
-2019-06-17 15:50 = This is some data I constructed from watching a previous test, similar results but not this exact video.[![](https://files.slack.com/files-pri/T676UDNG3-FKM0FJ3A8/ampskoyocobalt.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKM0FJ3A8/ampskoyocobalt.pdf?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-06-17 17:00 = The license plate is awesome Jeff
-
-2019-06-17 17:06 = Bling!
-
-2019-06-17 18:57 = I haven't put power on mine yet. So I had no idea how fast it was.
 
 2019-06-18 01:45 = Add another $41.50 to the parts list. I have received these parts and confirmed that the coupler is the correct one for the KOYO EPS output end (the short end)[![](https://files.slack.com/files-pri/T676UDNG3-FKN1KHY48/20190617_192712.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKN1KHY48/20190617_192712.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -926,69 +739,10 @@ Edited up to
 
 2019-06-18 13:40 = The OEM controller that is part of the KOYO EPS (the black cover one) is a layered board, 4 layers thick. That makes is difficult to reverse engineer. The more I read about the roll of data BUS on all types of vehicles, the more I believe that OEMs should be required to release that sort of proprietary coding after some time, maybe 5 years or so?.. For example, the adaptive cruse control radar would be very cheap and robust, but , as of now, nobody has cracked the CAN-BUS coding to get it to work with any other systems. Look at how many vehicles have self parking mode where steering and braking are computer controlled, but how few aftermarket systems are now available. Not to mention the cost of them. OEMs certainly need to protect their investment in technology and software, but the flip side of the equation of the life cycle of the parts, and also the innovation and development of systems for the betterment of mankind, there needs to be some middle ground. Oh, did I mention the liability issues?
 
-2019-06-19 04:10 = @
-
-2019-06-19 18:32 = I fixed my NTRIP Python problem. (Actually I didn't fix it, I kludged around it.) Sp now when the HTTP unexpectedly closes I detect zero length result and I close the connection and reopen it. It doesn't appear to miss a beat. I'll go put it on an antenna and see if I am actually getting RTK fix...
-
-2019-06-19 19:35 = I tested everything. I have a Python NTRIP client that connects to the Internet and publishes RTCM correcting data through a ROS topic. I have someone's random ROS node that connects to the F9P through the USB port. It subscribes to the RTCM topic and sends the correction data to the F9P. It reads ASCII NMEA sentences and binary uBlox UBX data from the F9P USB port. It publishes the usual /gps/fix and a few others. I do get the RTK fix. BUT... when I start the ROS node it overwrites my UART1 configuration and I can't connect my u-center software to debug things. So that is where I am at. It seems odd that I have two different ROS uBlox driver nodes that are both based off the original ROS driver node. And they are all totally different. I guess I have to pick one and figure it out.
-
-2019-06-19 19:50 = Seems liike there is always a --- BUT
-
-2019-06-19 22:50 = I made some progress. This is the u-Center software (on Windows) that I am using as a debug monitor. It shows the ground track, satelites, status, some NMEA messages and the incoming RTCM correction messages. All of the RTCM (NTRIP) messages are passing CRC. So this program is just watching on an extra UART.[![](https://files.slack.com/files-pri/T676UDNG3-FKQH8F3PF/2019-06-19_17_37_37-greenshot.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKQH8F3PF/2019-06-19_17_37_37-greenshot.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-06-19 22:56 = This is the Linux/ROS side. It is connected to the F9P with a USB cable. I am running my hacked NTRIP server (lower left) and it is sending correction messages through ROS topics to the uBlox driver node (bottom center). The upper left is the fix topic. The three small one on the right are navrelposned, navstatus and navposecef. The lower right shows which topics are available. You can see the NTRIP screen has one of the restarts where it detected a zero length data message and blatantly closed the HTTP connection and reopened it. Now I can go home happy for today...[![](https://files.slack.com/files-pri/T676UDNG3-FKJ6R7YV7/screenshot_from_2019-06-19_17_33_56.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKJ6R7YV7/screenshot_from_2019-06-19_17_33_56.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-06-20 23:53 = Hi All,
-
-2019-06-20 23:54 = I'm working on trying to get a zero turn mower to mow my orchard of tree nuts
-
-2019-06-20 23:55 = I've fitted up servos to control the mower. They're connected to a Pixhawk Cube. That side of things works pretty well.
-
-2019-06-20 23:55 = The tricky part is operating the mower in a GPS denied situation such as under the tree canopy. For that I'm trying with SLAM.
-
-2019-06-20 23:56 = At the moment I'm trying to get my Jetson TX2 companion computer / ZED stereo camera / RPLidarA2 all working together in RTABMAP ROS.
-
-2019-06-20 23:58 = Ubuntu 18.04 / ROS Melodic / OpenCV / RtabMap, using ZED odometry, possibly the Lidar for odometry also. ZED to produce a pointcloud to map the orchard.
-
-2019-06-20 23:58 = I could be a lot better with ROS. Would help a LOT!
-
-2019-06-21 01:39 = Very nice setup! Something to try: <http://answers.ros.org/question/225694/interfacing-rtabmap-and-robot_localization/>
-
-2019-06-21 13:51 = We?re working on this now!
-
-2019-06-21 13:57 = Awesome stuff re: the zero turn and your stack! We have a very similar setup to you, but leveraging a lot more ROS, including a custom planner we wrote for zero-turn mowers @
-
-2019-06-21 16:47 = Notes from the lawn tractor meeting: 11:02:42 From Sohin Shah : <https://www.pcbgogo.com/> 11:03:22 From Sohin Shah : <https://jlcpcb.com/> 11:25:18 From Matt Droter : Ublox F9P Dual GPS with heading <https://www.ardusimple.com/product/simplertk2b-heading-basic-starter-kit-ip67/> 11:25:19 From Al Jones : Ardusimple board <https://www.ardusimple.com/product/simplertk2b-basic-starter-kit-ip65/> 11:33:16 From Al Jones : ST-LINK and STM32 on Linux <https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux> 11:42:08 From Matt Droter : Sparkfun opto isolator <https://www.sparkfun.com/products/9118>
-
-2019-06-22 14:42 = Recording from the lawn tractor meeting: <https://youtu.be/K-_8NNu_N7s>
-
-2019-06-23 23:16 = @
-
-2019-06-23 23:20 = @ thanks, it's very much a work in progress. Just getting rtabmap working. Then want to fuse my rtk gps data for absolute position updates where available. Navigation stack, probably TEB planner still to add. Can you tell me about your path planner at all? I need to be able to map my orchard then add info such as row numbers so that I can direct the mower to a defined task. Trying to achieve a pass of the tree rows at a small offset from the trees (300mm maybe), then a second pass offset another 1800mm (6' mower deck).
-
-2019-06-24 17:24 = I see when I started my presentation I was displaying a random screen instead of the uBlox -center software. So when I kept saying "You can see here..." no one could see anything. :slightly_smiling_face:
-
-2019-06-24 21:21 = Going to present at the meeting tomorrow evening! @! you should tune in. We have two ekf filters, one for discrete and one for continuous. Discrete fuses RTK, and the continuous is odom+IMU
-
-2019-06-24 21:39 = @ If you can't make the meeting the video will be posted in a couple of days later.
-
-2019-06-24 22:33 = Thanks @ . I?ll try to tune in, otherwise I?ll watch the video. Cheers @
-
-2019-06-26 02:00 = who was that from NZ in the meeting?
-
-2019-06-26 02:01 = That is @
-
-2019-06-26 02:02 = thanks
 
 2019-06-27 00:33 = Working on getting the dimensions correct for gears on the rear axle to drive an AS5600 encoder for odom data.[![](https://files.slack.com/files-pri/T676UDNG3-FKL9NUWN7/image_from_ios.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FKL9NUWN7/image_from_ios.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-06-27 00:57 = <#CBQDL2GFP|lawntractor> Just a reminder, we have an open meeting on Friday's to discuss whatever is on people's mind related to converting lawn tractor's to ROS. Matt and I are focused on a Cub Cadet. Jeff has Sammy. Others join and share what's going on in their journey. The web meeting link is the same as the Tuesday meeting: <http://meet.ros-a.org> Meeting ID is: 143104309. The call starts at Noon (US ET) and typically lasts 45-60 minutes. Supporting files are in the G-Drive ROS_lawn_tractor folder. We chose Noon to try and accommodate schedules, but are open to considering adjusting if there are 2-3 others that would prefer a different time. Join if you can.
 
-2019-06-27 10:37 = I always wonder where I will find just the right gear. I had never considered making my own gears.
-
-2019-06-27 10:37 = How did you attach your gear to the axle?
-
-2019-06-28 16:43 = Notes from the lawn tractor meeting: 11:11:53 From Matt Droter : Fusion 360 CAD Software <https://www.autodesk.com/products/fusion-360/overview#banner> 11:27:14 From Al Jones : RPi3 vs. 4 <https://www.cnx-software.com/wp-content/uploads/2019/06/Raspberry-Pi-4-Phoronix-Benchmarks-John-The-Ripper.png> 11:32:03 From Matt Droter : MicroCenter Locations <https://www.microcenter.com/site/stores/default.aspx> 11:35:10 From Sohin Shah : <http://www.intelligentmarking.com/> 11:37:57 From Sohin Shah : <https://intelligentmarking.com/> 11:40:47 From Al Jones : Marking robot write up <https://sportsturfonline.com/2017/02/28/turf-tank-robot-marks-fields/>
 
 2019-06-28 16:50 = Looks like the Intelligent Marking robot "is" using ROS. Youtube video showing how to create ROS bag file to send in to aid in debugging. <https://www.youtube.com/watch?v=jZJHkmBY4Rw>
 
@@ -998,53 +752,16 @@ Edited up to
 
 2019-06-28 20:58 = This page has a slightly different view of the Raspberry Pi 4 board over previous versions: <https://medium.com/@ghalfacree/benchmarking-the-raspberry-pi-4-73e5afbcd54b>
 
-2019-06-29 01:32 = Great diagram @!
-
-2019-06-29 17:17 = Recording from the lawn tractor meeting: <https://youtu.be/PRDspCzIfJg>
-
 2019-07-01 12:50 = Making progress switching to magnetic rotation sensor for odometry. Hoping to mount the STM32 (blue pill) next to the sensor to eliminate I2C transmission issues and publish straight from the point of capture. Resolution is 65K per revolution of the magnet. Gears are configured for 3 revolutions per revolution of the tire. Will need help some day converting to aluminum gears. cc: @ @[![](https://files.slack.com/files-pri/T676UDNG3-FL0PE66FN/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FL0PE66FN/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-07-02 00:11 = CNC for cutting out gears? @
 
 2019-07-05 15:05 = I'm pretty happy with the updated form of soldering the AS5048 and the STM32 on the same protoboard. My next obstacle is to get the STM32 board to talk I2C. It seems the wire.h library that works for Arduino and Teensy is not working on the STM32. I'm getting an error on the "Wire.setSDA(PB11);" statement. cc: @ @[![](https://files.slack.com/files-pri/T676UDNG3-FL84TAS30/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FL84TAS30/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-07-05 17:02 = Notes from the lawn tractor meeting: 10:59:37 From Al Jones : I2C Scanner for STM32 <https://github.com/stm32duino/Arduino_Core_STM32/blob/master/libraries/Wire/examples/i2c_scanner/i2c_scanner.ino> 11:02:19 From Matt Droter : STM32F103 SPL Tutorial 6 ? I2C Interface <http://www.handsonembedded.com/stm32f103-spl-tutorial-6/> 11:16:33 From Al Jones : Al's notes about getting STM32 to work first time: <https://docs.google.com/document/d/1_eodTOX-NzyAbSFVIcwq52y_-EcRCM7qO4DgbZf98tg/edit> 11:33:01 From Matt Droter : cubic spline interpolator for path smoothing <https://github.com/gkouros/path-smoothing-ros> 11:34:58 From Matt Droter : Pure Pursuit <https://github.com/larics/pure_pursuit/> 11:49:40 From Al Jones : Al's notes on steering overview flow: <https://drive.google.com/drive/folders/19LhkZiNeAoyKZX2OiOa8pUr3p2K_fKfV> 11:50:57 From Matt Droter : ROS lawn_tractor safety system <https://drive.google.com/open?id=130skA97lfejbSxHW7Xglh4feI7UOnHVa> 11:54:16 From Matt Droter : <https://drive.google.com/open?id=1RFQ89ctrUUNL8wg7n2Q9cvzDb4BLi1y2> 11:59:19 From Matt Droter : AgInfo Conference <https://www.infoag.org/Program/At-A-Glance>
-
-2019-07-05 18:41 = Recording from the Lawn Tractor meeting: <https://youtu.be/wnXnZdxiRt8>
-
-2019-07-12 17:14 = Notes from the lawn tractor meeting: 11:07:08 From Jeff Sampson : Ardurover platform: <https://www.youtube.com/watch?v=Qy0bUDIfU_U> 11:08:00 From Jeff Sampson : Razor ATV on eBay: <https://www.ebay.com/itm/24v-Kids-ATV-Up-To-8-Mph-Electric-Razor-Quad-Beginner-4x4-FREE-SHIPPING/153541798071?hash=item23bfcde8b7:g:uNEAAOSwxBlc9GO~> 11:20:34 From Sohin Shah : MPJA Surplus: <https://www.mpja.com/> 11:26:27 From Al Jones : 6 lead led <https://www.mouser.com/ProductDetail/OSRAM-Opto-Semiconductors/LTRBGFSF-ABCB-QKYO-Z?qs=JdgXXoipWqVjpN1BVQy1wg%3D%3D> 11:29:39 From Sohin Shah : Strobe Beacon 10W: <https://www.ebay.com/itm/10-LED-Car-Bus-Emergency-Warning-Strobe-Beacon-Round-Alarm-Flash-Light-12V-Amber/183844985194?hash=item2ace03d96a:g:S4sAAOSwOYRcPWp~> 11:53:35 From Matt Droter : Intel® RealSense? Tracking Camera T265 <https://www.intelrealsense.com/tracking-camera-t265/> 12:03:03 From Jeff Sampson : Home Brew Robotics: <https://www.youtube.com/channel/UCoCCc1eymhUl0Xrix_nFHlQ> 12:03:18 From Jeff Sampson : Show and tell 3: <https://www.youtube.com/watch?v=lukCdhV3UEs> 12:10:44 From Sohin Shah : Safety WG: <https://discourse.ros.org/t/safety-critical-wg/8884/33>
-
-2019-07-12 23:43 = Recording from the lawn tractor meeting: <https://youtu.be/kZkRv-ihn9o>
-
-2019-07-15 03:21 = I wasted most of the day today. First I decided I needed to modify one or both ends of my remote control software. But I could not find any source code. I literally spent 3 or 4 hours digging through computers until I found it. Then I could not get a simple single channel relay board to work. Turned out to be a hardware problem. The board runs on 5V. I was driving the input with a 3.3V processor. But the board was designed to have a low active input. Turns out 0V and 3.3V are both considered low when you have a 5V supply on the board. I looked around and found a board that has an opto isolator and works for 3.3V or 5V logic. But that wasted more of life to figure out. I also had code in my message received loop on the receiver end to turn the eStop relay on or off based on the message. But if I stop receiving messages then there is nothing to turn the relay off. So I need to add a loop counter or timer that turns the relay off if the transmitter stops transmitting. I'm glad I noticed that BEFORE my mini-tractor was running amok. :open_mouth:
-
-2019-07-15 17:55 = ?Some days you write the software to drive the automated lawntractor. Some days, the automated tractor drives you.?
-
-2019-07-16 11:21 = After bad days working on mower software the best stress reliever is drinking beer and jumping on the zero turn mower for a few hours:grin:
-
-2019-07-16 15:00 = I don't have access to the farm anymore. If I spend a relaxing several hours on a mower I will end up mowing the entire neighborhood.
 
 2019-07-17 00:39 = Diagram of the electrical components to automate the lawn tractor.[![](https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FLGN8KQ3S/electrical.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-07-17 01:59 = @
-
-2019-07-17 01:59 = has joined #lawntractor
-
-2019-07-22 19:00 = @ set the channel topic: <https://github.com/ros-agriculture/ros_lawn_tractor/>
 
 2019-07-25 18:57 = I'm hoping to get input tomorrow at the weekly call (Noon ET) on the ROS messages for steering and speed control so I can improve this documentation.[![](https://files.slack.com/files-pri/T676UDNG3-FLKT5LQFK/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FLKT5LQFK/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
 2019-07-26 00:36 = I did a quick test of my mini-tractor beacon. Instead of wasting my time with cardboard and electrical tape I should have just soldered everything down to a perf board. <https://youtu.be/vkBnj7TBhc4>
-
-2019-07-26 16:45 = I?m not seeing the meeting link for lawn tractors, do I need to change something in my ?setup?, thanks
-
-2019-07-26 16:46 = <http://meet.ros-a.org>
-
-2019-07-26 16:46 = : <http://meet.ros-a.org>
-
-2019-07-26 17:04 = Notes from the lawn tractor meeting: 11:11:30 From Matt Droter : TEB Planner - <http://wiki.ros.org/teb_local_planner/Tutorials/Planning%20for%20car-like%20robots> 11:17:30 From Matt Droter : <https://github.com/danielsnider/simple_drive> 11:19:27 From Matt Droter : simple_drive wiki <http://wiki.ros.org/simple_drive> 11:46:41 From Matt Droter : Calculating steer angle <https://medium.com/@waleedmansoor/how-i-built-ros-odometry-for-differential-drive-vehicle-without-encoder-c9f73fe63d87>
-
-2019-07-27 15:02 = Recording from the lawn tractor meeting: <https://youtu.be/b4GBtTtsa5g>
 
 2019-07-28 01:44 = 12pm EST is 4am down here. I"m still in the land of nod (asleep) I keep up to date by watching the recording
 
@@ -1052,45 +769,15 @@ Edited up to
 
 2019-07-31 16:29 = Not sure we will need to helicopter in to do field tests anytime soon, but I thought there were a lot of practical tips that could be used as we test our lawn tractors. <https://clearpathrobotics.com/blog/2019/06/our-top-tips-for-conducting-robotics-field-research/?utm_source=newsletter&utm_medium=email&utm_campaign=july>
 
-2019-08-02 15:51 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-08-02 17:08 = Notes from the lawn tractor meeting: 11:07:04 From Matt Droter : Send cmd_vel commands for testing <http://wiki.ros.org/rostopic#rostopic_pub> 11:33:07 From Matt Droter : ROS Watchdog Timer - <http://wiki.ros.org/watchdog_timer> 11:37:33 From Matt Droter : Watchdog timer for teensy <https://bigdanzblog.wordpress.com/2017/10/27/watch-dog-timer-wdt-for-teensy-3-1-and-3-2/> 11:46:25 From Jeff Sampson : Robot Web Tools: <http://robotwebtools.org> 11:52:22 From Matt Droter : ROS Arduino Tutorials <http://wiki.ros.org/rosserial_arduino/Tutorials> 11:53:44 From Matt Droter : rostopic pub -r 10 /servo std_msgs/UInt16 45 11:59:15 From Matt Droter : Add suggestions for the lawn tractor safety project on github teams - <https://github.com/orgs/ros-agriculture/teams/safety> 12:04:30 From Jeff Sampson : <http://wiki.ros.org/move_base_flex>
-
-2019-08-02 19:08 = Recording from the lawn tractor meeting: <https://youtu.be/JvzchYUuCJA>
-
-2019-08-07 22:56 = Does this all go on a single board?
-
-2019-08-07 23:02 = Right now it is separated out on three layers. All of the items on in the vehicle control box could be on one board. Or maybe there is a device like this <https://www.controllino.biz/> that could do most of the functions.
-
-2019-08-07 23:04 = The GPS and Cytron Motor driver are mounted on one board. The Pi and 8-channel relay are put on a mounting plate. Then the Teensy is on a perf board with other electronics like voltage dividers and pull up resistors.
-
-2019-08-07 23:05 = Each setup is a little different with different components for each of the robots.
-
-2019-08-07 23:06 = If we used Linorobot (<https://github.com/linorobot/linorobot/wiki/1.-Getting-Started>) for the main robot software there might be a way to configure the different hardware.
-
-2019-08-07 23:10 = My idea is to support just one configuration for now. I understand there are several different possibilities as we change components, but I'm trying to find certain components that are common, and put them on one layer of the circuit board. Then, make a board with a set of components that work. If in the future someone wants to change the components, they should be able to change it with minor changes to the board design.
-
-2019-08-09 15:55 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-08-09 16:48 = Notes from the lawn tractor meeting: 11:19:47 From Sohin Shah : <http://firmata.org/wiki/Main_Page> 11:20:02 From Sohin Shah : <https://pypi.org/project/PyMata/> 11:20:18 From Matt Droter : Linorobot setup <https://github.com/linorobot/linorobot/wiki/1.-Getting-Started> 11:40:04 From Matt Droter : Safety Critical WG meeting <https://discourse.ros.org/t/safety-critical-wg-meeting-4/9996/3> 11:40:16 From Matt Droter : ROS VS Code URDF Preview of Robot Model - <https://youtu.be/HOVs7vylcC8> 11:42:34 From Matt Droter : Linux screen recorder <https://github.com/vkohaupt/vokoscreen> 11:43:19 From Sohin Shah : <http://comma.ai>: <https://comma.ai/> 11:45:38 From Al Jones : Weekly newsletter <https://weeklyrobotics.com/>
-
-2019-08-09 16:53 = What is rqt plot - <https://youtu.be/HbNIBZwvFi4>
-
-2019-08-09 17:48 = Recording from the lawn tractor meeting: <https://youtu.be/rQCXXMgKKVI>
 
 2019-08-12 21:40 = Lawn tractor project in Argentina[![](https://files.slack.com/files-pri/T676UDNG3-FMC2P49GX/tractor1.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMC2P49GX/tractor1.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
 2019-08-12 21:40 = <https://github.com/rje1974/Proyecto-Pochito/wiki>
 
-2019-08-13 02:21 = Bien hecho!
-
 2019-08-14 20:31 = Argentina Project - Toyota electric power steering unit mounted onto the lawn tractor.[![](https://files.slack.com/files-pri/T676UDNG3-FMCQK7CP7/steering_motor_mount.jpeg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMCQK7CP7/steering_motor_mount.jpeg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-08-16 15:59 = Trying to get logged in to the Zoom call. Matt said he made me an admin. Hang tight.
 
-2019-08-16 16:00 = I may not make the meeting. I upgraded to Windows 10. I am fighting with that. My Linux doesn't want to play either.
 
-2019-08-17 16:34 = Recording from the lawn tractor meeting: <https://youtu.be/QPeKGXOHN10>
 
 2019-08-18 20:46 = Steering test. Using Robot_Steering in RQT <http://wiki.ros.org/rqt_robot_steering> Steering controller and sensor <https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller> Teensy software for controlling motor from ROS cmd_vel topic <https://gist.github.com/droter/77108f3d12a21b577b90c588d7d09f8b>[![](https://files.slack.com/files-pri/T676UDNG3-FM4M1F90B/img_20190818_174156.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FM4M1F90B/img_20190818_174156.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -1116,23 +803,6 @@ Edited up to
 
 2019-08-22 23:34 = If you are using a TimerOne or TimerThree on your Teensy be sure to stay off of these pins if you are using them as PWM's. Lesson learned. <https://www.pjrc.com/teensy/td_libs_TimerOne.html>[![](https://files.slack.com/files-pri/T676UDNG3-FMF7X31MF/timer.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMF7X31MF/timer.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-08-23 00:02 = How many boards did you break?
-
-2019-08-23 00:03 = Question... Why the teensy?
-
-2019-08-23 00:32 = Haha no boards blew up thankfully but steering control was terrible. Got the teensy from <http://linorobot.org> system. Speed and IO. Arduino compatible and ease of use.
-
-2019-08-23 03:35 = I made some progress, forward and backward. I got my interrupt driven UART receive routine working. The resulting code is nowhere near what I expected it to be. But it seems to work. But, now my CAN interface doesn't work. I put on a USB/CAN adapter to watch it and the remote control is transmitting CAN packets. So my ST Micro Discovery board isn't working. Maybe there is a conflict between CAN1 and USART2. They keep warning me about such things. Luckily I have a copy of the code before my Windows 10 upgrade last week. And I noticed the CAN interface wasn't working yesterday. So I can compare the code differences to see if I fat fingered something. Or I can strip my existing code down to just the CAN interface to see if that works.
-
-2019-08-23 15:52 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-08-23 17:22 = Notes from the lawn tractor meeting: 11:01:24 From Matt Droter : Dr. El Houssein Chouaib Harik - Center for Precision Agriculture (<http://precisionag.no>) Chouaib is a researcher who is specialized in the development of robotic solutions going from hardware architecture to the establishment of control laws and their integration on real platforms. He is specialized in mobile robots navigation, Human Machine Interfaces, embedded systems, and heterogeneous multi-robot cooperation. He is working on the development of new robotic approaches for precision agriculture. Papers <https://www.nibio.no/en/employees/el-houssein-chouaib-harik?locationfilter=true> 11:21:53 From Sohin Shah : VectorNav IMU: <https://www.vectornav.com/products/vn-100/development-tools> 11:50:31 From Sohin Shah : ETHz Path Planning: <https://github.com/ethz-asl/polygon_coverage_planning> 11:58:11 From Chouaib : <https://github.com/scikit-fuzzy/scikit-fuzzy> 12:01:07 From Matt Droter : <https://processing.org/reference/environment/> 12:06:06 From Matt Droter : electric power steering <https://www.ebay.com/itm/Power-Steering-Pump-Electric-Assembly-Fits-2004-ION-592960/143349726679?hash=item21604f3dd7:g:kSoAAOSwYeZdSzMN> 12:06:47 From Matt Droter : steering control <https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller> 12:09:12 From Matt Droter : super servos <https://www.ebay.com/itm/SUPER200-300-500-High-Torque-Metal-Servo-12-24V-300kg-cm-0-5S-60-Degree-BEC-5V/312740855204?hash=item48d0cebda4:m:meRW-MMxSFfPXT4Cd81JE9A> 12:10:25 From Matt Droter : AgOpenGPS Dokuwiki- <http://agopengps.gh-ortner.com/doku.php> 12:10:53 From Jeff Sampson : Link to YouTube videos: <https://www.youtube.com/user/FarmerBrianTee>
-
-2019-08-23 18:40 = I think I figured out why my CAN interface stopped working. You set up parameters in the setup tool (CubeMX). Then click generate code and it rewrites the c-code files. But I had manually changed the c-code file and did not go back and update the original parameters. So I think it is right now. I'll go home tonight and reload it to see if it is fixed.
-
-2019-08-23 18:41 = Oh, and my backup file I found wasn't from last week. It was several weeks old. But it told me what I needed to know.
-
-2019-08-24 14:00 = Recording from the lawn tractor meeting: <https://youtu.be/zOgJNwGXBSg>
 
 2019-08-24 15:19 = Test path with pure_pursut package ( <https://github.com/larics/pure_pursuit/>) and off path error display in rviz <https://drive.google.com/open?id=1YcYaTNSHWw2HDuP6HsFxNisBag7b-2-N>[![](https://drive.google.com/open?id=1YcYaTNSHWw2HDuP6HsFxNisBag7b-2-N)](https://drive.google.com/open?id=1YcYaTNSHWw2HDuP6HsFxNisBag7b-2-N)
 
@@ -1164,17 +834,6 @@ Edited up to
 
 2019-08-28 16:50 = My eStop circuit on my Mini-Tractor looks something like this. The manual eStop must be on, the remote eStop relay must be on. The sense output lets me monitor that condition. The microcontroller enables also get a vote if either or both motors get power.[![](https://files.slack.com/files-pri/T676UDNG3-FMLTTJJKT/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMLTTJJKT/image.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-08-29 14:17 = @ Do you have a partial board layout for this hardware? Would be fun to get this version 0.1 printed out to learn the process.
-
-2019-08-29 18:35 = We are looking at switching to the TEB planner with move_base_flex for the next release. <http://wiki.ros.org/teb_local_planner> <http://wiki.ros.org/move_base_flex>
-
-2019-08-30 15:57 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-08-30 16:54 = Notes from the lawn tractor meeting: 11:39:13 From Matt Droter : Piksi standard driver <https://support.swiftnav.com/customer/en/portal/articles/2924342-using-ros-with-swift-navigation-gnss-devices> 11:40:15 From Jeff Sampson : Swift nav with ethernet: <http://wiki.ros.org/swiftnav_ros> 11:45:02 From Albert Jones : <http://rosagriculture.org/docs/> 11:46:43 From Matt Droter : Teams - <https://github.com/orgs/ros-agriculture/teams/lawn_tractor> 11:50:17 From Matt Droter : Fuse <https://github.com/locusrobotics/fuse> 11:52:40 From Matt Droter : ROS RQT Plot <http://wiki.ros.org/rqt_plot> 11:53:05 From Matt Droter : Tutorial for RQT Plot <https://www.youtube.com/watch?v=HbNIBZwvFi4>
-
-2019-08-31 14:14 = Recording from the lawn tractor meeting: <https://youtu.be/v4zdeQC9RCg>
-
-2019-08-31 17:29 = I have a safety board ready for printing. I can start working on a board layout for this right away
 
 2019-09-01 21:10 = Steering angle sensor installed on the front axle and publishing raw position, and angular.z value 1.0 (left) to -1.0 (right). Code here: <https://drive.google.com/open?id=1H9ip4MGZyUVsJ-UBA7pz8caqeUk8vfbP>[![](https://files.slack.com/files-pri/T676UDNG3-FMZFNMJR4/screenshot_from_2019-09-01_06-54-26.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMZFNMJR4/screenshot_from_2019-09-01_06-54-26.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
@@ -1182,47 +841,9 @@ Edited up to
 
 2019-09-08 19:36 = Joystick node for the lawn tractor <https://github.com/ros-agriculture/tractor_teleop>
 
-2019-09-08 21:18 = I have been playing with my encoders. I have one on my motor. It gives me 43,200 counts/rev of back wheels. There are two encoders on the back wheels. They are 1536 counts/rev of back wheels. I have been noticing a strange sound when going in reverse. I had ignored it. When I looked at some plots I could see some chatter on the plots when going backwards. I loosened one encoder I thought was set too tight, I loosened it again. It was still a problem. I tracked it down to the motor encoder. The misalignment coupling between the motor and encoder is broken. So I need to replace that. Here are some plots.
-
-2019-09-08 21:24 = This is the counts per 1/10 of a second. (I think, I'll have to double check that.) The yellow and blue are wheels encoders. Their scale is on the left vertical axis. The orange is the motor encoder. Its scale is on the right hand vertical axis. The yellow and blue aren't tracking because it is up on blocks and that is the effect from the mechanical differential. And the motor encoder is approximately 28 time faster.[![](https://files.slack.com/files-pri/T676UDNG3-FMTC2PX7D/2019-09-08_15_41_47-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FMTC2PX7D/2019-09-08_15_41_47-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-08 21:27 = This is the recovered positions. The result of adding up the individual counts per 1/10 second. Again note the motor is on the right hand vertical axis.[![](https://files.slack.com/files-pri/T676UDNG3-FN6MT5SNT/2019-09-08_15_40_55-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN6MT5SNT/2019-09-08_15_40_55-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-08 21:32 = This checks to see if the two methods of odometry measurement are tracking. This is the averaged wheel encoder (to make up for the differential). Compared to the motor encoder, which is divided by 28 so they advance at the same speed. You can see the chatter on the orange line when I go backwards. Hopefully that will go away when I replace the misalignment coupling.[![](https://files.slack.com/files-pri/T676UDNG3-FN4S0931T/2019-09-08_15_43_45-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN4S0931T/2019-09-08_15_43_45-motor02.ods_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-09 00:15 = It looks like my steering feedback needs some work. The blue line is my joystick value multiplied by a scale factor sent to the R/C servo. The orange line is the voltage from the servo (I think it has a low pass filter with 10K resistor and 0.1uF cap) The yellow line has a running average filter applied to the orange line. Maybe I can put a buffer inside the servo so I send a low impedance voltage to the electronics box. Or I may be able to add an internal Arduino board inside of the servo (like Matt did). I could either do A/D conversion there or add an I2C interface to the magnetic rotation sensor.[![](https://files.slack.com/files-pri/T676UDNG3-FN4DPR4FN/2019-09-08_19_07_02-speed_adc1_steer_02.txt_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN4DPR4FN/2019-09-08_19_07_02-speed_adc1_steer_02.txt_-_openoffice_calc.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-09 01:16 = nice graphics @ How did you produce this graph? Is this Excel?
-
-2019-09-09 01:18 = Testing steering control. Graph shows steer angle as I move angular.z to different points. I need to publish target angle so I can work on adjusting the steering control. Thanks Matt for the support. Initial code here: <https://drive.google.com/open?id=1nbOcpiNXdP3RHp7nlieUDrc5kAtMV30Y>[![](https://files.slack.com/files-pri/T676UDNG3-FN4UBU6F7/screenshot_from_2019-09-08_20-40-17.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN4UBU6F7/screenshot_from_2019-09-08_20-40-17.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-09 15:23 = Is your steering angle sensor used both to position the steering motor and to report steer angle for odometry? Or are those done separately?
-
-2019-09-09 20:45 = The image above is graphing the "raw" sensor data (front_angle_raw) and the "raw" data after it is processed by a Kalman filter (front_angle_klm). Both are published to ROS from my steer angle Teensy in front_angle_v1.cpp. I'm subscribing to front_angle_klm in my steer motor Teensy in steer_control_v1.cpp which is used to calculate steer_error to drive the steering motor. I'm not smart enough to know about any further needs to feed an odometry function.
-
-2019-09-10 01:53 = I was thinking that if you had two different sensors that you might have a hard time getting them to agree. But with one sensor, then position in equals position out.
-
-2019-09-10 03:37 = After my melt down, I made another test. This shows left, right, average speed. The resulting heading. The actual speed. And the X/Y position plot. Since it is up on blocks and one side is turning much faster than the other, it thinks it is driving in circles.[![](https://files.slack.com/files-pri/T676UDNG3-FN608RTRS/2019-09-09_22_28_26-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN608RTRS/2019-09-09_22_28_26-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)[![](https://files.slack.com/files-pri/T676UDNG3-FN8L84NMU/2019-09-09_22_28_53-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN8L84NMU/2019-09-09_22_28_53-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)[![](https://files.slack.com/files-pri/T676UDNG3-FN608RU20/2019-09-09_22_29_27-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN608RU20/2019-09-09_22_29_27-new_text_document.txt_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)[![](https://files.slack.com/files-pri/T676UDNG3-FN608RTRA/2019-09-09_22_35_42-diff_odom_excel.xlsx_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN608RTRA/2019-09-09_22_35_42-diff_odom_excel.xlsx_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-12 20:06 = On the tach discussion from this week; this is an interesting reference for an accessible connection to a micro. <http://www.sportdevices.com/rpm_readings/index.htm>
-
-2019-09-13 15:57 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-09-13 16:45 = Notes from the lawn tractor meeting: 11:16:51 From jeff : Paper on steering control: <http://www.me.umn.edu/courses/me5286/vehicle/Notes/notes%202015/Steering%20Controller.pdf>
-
-2019-09-14 02:57 = Recording from the lawn tractor meeting: <https://youtu.be/KAAjcUqn25k>
 
 2019-09-16 16:23 = When I was ordering my replacement misalignment coupling I noticed they have a giant servo that is similar to the Super200 Servo. I had been looking at these on eBay but this one was right in front of me... It showed up this morning. I'll have to play with it and see if it performs any better the Super200. Hopefully it will. It does not come with the round adapter plate. Someone in California also has these cheaper, but they are labeled 380kg/cm instead of 180kg/cm. I would have to get one to test the speed. So I will probably order there if I get another one. <https://www.mpja.com/High-Torque-DC-Servo-Motor_Driver-180g_cm/productinfo/34108+MD> <https://www.mpja.com/High-Torque-DC-Servo-Motor_Driver-380kg_cm/productinfo/34109+MD> <https://www.ebay.com/itm/High-Torque-Servo-DC12V-24V-380kg-cm-Steel-Gear-for-Robot-Mechanical-Arm-USA/113876019425>
 
-2019-09-16 19:25 = I have another guinea pig as a design example. I took most of last week off. When came back today I was told that they decided while I was out that decided to build a small robot as a test vehicle. And they started ordering parts. So I should have a lot of input to that design. They ordered two wheel chair motors and they plan to use a Danfoss "high power" controller to drive the motors. Which means it is a programmable controller that has two 25A h-bridge outputs and two 15A h-bridge outputs.
-
-2019-09-17 01:08 = Just a quick update. I connected my new high power servo to a servo tester and a 12V battery. This one seems to track much better than the Super200. I did notice the range pot actually compresses the range down. So I can get 300 degrees with 1-2ms. And I can also set it to 90 degrees with 1-2ms.So it seems to be scaling insted of just clipping. I seem to recall that I thought the Super200 just limited the range but just cut it off and didn't actually scale it. I may be wrong about that. This one seems slow. It appeared to be about 2 secs for the 300 degrees. It appeared to be about 1 second for 90 degrees, which I thought should be faster than that with the reduced range. When I get some time I'll test it at 24V. But I think it will be fairly easy to swap this out for the Super200.
-
-2019-09-17 02:49 = I went back and tried the new servo on 24V. It is much snappier. And it is somewhat faster. If I were to reduce the span to 60 degrees total, it may indeed be 0.5 seconds per 60 degrees. But i'm guessing now since it is set to about 90 degrees. I'll have to give some thought to switching from a 12V system to a 24V system. Or just running the servo on 24V... But I should try swapping it into the min tractor before I make any major changes.
-
-2019-09-17 03:09 = I said I would never do this... I always believe in matching your high power loads (I.e., motors) and batteries. But my current choices seem to be: Leave it as is. Or switch everything to a 24V system (which gets complicated). Add an additional 12V battery in series with the R/C servo (seems sloppy). Or this solution, which is to add a step-up converter. I decided itis worth a shot and it will be fairly easy to try out. <https://www.ebay.com/itm/DC-DC-12V-Step-Up-to-24V-3A-72W-Car-Power-Converter-Regulator-Waterproof/172929847565>
-
-2019-09-17 03:11 = PS: When we got our $5k Delphi radar, it came with one of these from Amazon... :open_mouth:
 
 2019-09-17 15:02 = In the last couple of days I was thinking of making another pitch to people that are running their eStop through a microcontroller. I was envisioning some kind of switch that gives you normally closed contacts. You could insert "something" into the jaws of the switch to hold it open. You could have a cord attached to this "thing" so you could pull it out and the switch would close. So you could connect this to a gas engine magneto and kill the engine if you yank the "thing" out. This is probably similar to jet skis and ATVs that have lanyards so they don't get away from you when you fall off. To explain it I was thinking of a spring clothes pin for the switch and something like a popsicle stick that would get wedged between it. In real life you would probably want something more elaborate. But I figured this explanation would get the point across. And then I just found a picture of one! <http://www.hessmer.org/blog/wp-content/uploads/2010/07/2010-06-12-16-20-16-073.jpg> On this page: <http://www.hessmer.org/blog/page/3/>
 
@@ -1234,13 +855,9 @@ Edited up to
 
 2019-09-19 02:43 = I played with my odometry some more today. I decided my Ackermann algorithm was deficient and I added to it. But it still gives me the same kind of plot when I follow the same counter-clockwise pattern as before. But if I go the other direction I get a real cute flower pattern. But I am going to give up on it for the moment. I'll try it again after I replace the giant R/C servo.[![](https://files.slack.com/files-pri/T676UDNG3-FN60U5543/2019-09-18_21_37_06-odoma13.ods_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FN60U5543/2019-09-18_21_37_06-odoma13.ods_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)[![](https://files.slack.com/files-pri/T676UDNG3-FNB2MFX5X/2019-09-18_21_36_07-odoma12.ods_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FNB2MFX5X/2019-09-18_21_36_07-odoma12.ods_-_excel.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-09-20 15:56 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-09-21 14:05 = Recording from the lawn tractor meeting: <https://youtu.be/9taIx63Ck1c> 11:45:52 From Albert Jones : Danfoss aquisition <https://www.danfoss.com/en/about-danfoss/news/cf/danfoss-acquires-the-remote-control-business/>
 
 2019-09-22 12:09 = PID tuning for steering using only Ki is about as far as I'm going to take it for right now. I am hopeful it will be good enough for testing. Out of the dozens of tests, these were the closest. The notes were to identify the obvious differences. `//float steer_Ki = 0.0034; // ok, but not great -1350 left gap, 1450 right gap - settles straight from left .75 - error -414 from right` `//float steer_Ki = 0.0033; //ok, but not great -1300 left gap, 1200 right gap - settles straight from left .75 - error -419 from right` `//float steer_Ki = 0.0032; // ok, but not great -1300 left gap, 1300 right gap - settles straight from left .75 - error -424 from right` `float steer_Ki = 0.0031; // ok, but not great -1370 left gap, 1485 right gap - settles straight from left .75 - settles straight from left .75 (~-390)` `//float steer_Ki = 0.0030; // ok, but not great -1600 left gap, 1700 right gap - settles straight from left .75 - settles straight from left .75 (-390)`[![](https://files.slack.com/files-pri/T676UDNG3-FNM08KWPJ/steer_ki___0.0031.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FNM08KWPJ/steer_ki___0.0031.png?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
 
-2019-09-22 20:50 = nice!
 
 2019-09-23 19:04 = My other giant servos showed up today. They claim it is almost twice the torque but they list the same speed. So I assumed the gearbox had extra reduction. But when I tried the new ones they seem to be about the same speed. So maybe it just has a different motor that allows more current, which accounts for more torque. The $69 one has the most gain and starts and stops fairly abruptly. The new one has sufficient gain to track. The original Super200 has low gain and does not track well. The boards on the $69 unit and the $48 unit look very close, if not identical. But I assume the Chinese are quick to copy Chinese products just like they copy US products. <https://www.ebay.com/itm/High-Torque-Servo-DC12V-24V-380kg-cm-Steel-Gear-for-Robot-Mechanical-Arm-USA/113876019425>
 
@@ -1282,13 +899,8 @@ Edited up to
 
 2019-09-27 06:43 = There is an alternative to the Pozyx which is cheaper, and more accurete according to the specification. I have tried it, and was quite satisfied with it (to a certain extent). I have used for a recently published paper (<https://www.mdpi.com/1424-8220/19/16/3606>), and the video is now available online: <https://www.youtube.com/watch?v=G79w3trSPQM>. The system is called Marvelmind (<https://marvelmind.com>). And it has already a ROS package for it.
 
-2019-09-27 15:52 = Lawn tractor meeting (12 noon EST) is about to start. <http://meet.ros-a.org>
-
-2019-09-27 16:52 = Notes from the lawn tractor meeting: 11:34:37 From Al Jones : Digi cell modem <https://www.digi.com/products/networking/cellular-routers> 11:35:41 From Al Jones : Digi cell modem <https://www.digi.com/products/networking/cellular-routers/industrial/digi-transport-wr31> 11:36:54 From Al Jones : Digi cell modem <https://www.digikey.com/product-detail/en/digi-international/WR31-M82A-DE1-TB/602-2277-ND/9602601?WT.z_cid=ref_neda_dkc_buynow_digiintl&utm_source=ecia&utm_medium=aggregator&utm_campaign=digiintl>
 
 2019-09-27 18:16 = I took the board off one of the new servos. Partly I wanted to see what the pot connections looked like. Also it looked like it had a solder glob around the pot shaft that needed removed. When I got it apart it looks like they wedged that piece of aluminum foil between the shaft and the hole in the pot. So it wasn't solder. I didn't put it back in. It also looks like I can solder a wire onto the center terminal of the pot to get position feedback voltage.[![](https://files.slack.com/files-pri/T676UDNG3-FNFCSC274/dscn0757.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)](https://files.slack.com/files-pri/T676UDNG3-FNFCSC274/dscn0757.jpg?t=xoxe-211232464547-782899836837-782901771344-f69564514ae15f5ea225519857146990)
-
-2019-09-27 18:45 = Recording from the lawn tractor meeting: <https://youtu.be/KL3m24W1HPg>
 
 2019-09-27 18:52 = On my lawn tractor the Reverse Switch goes to ground when closed. // setup reverse switch pinMode(reverseSwitch, INPUT_PULLUP); I also added an external pullup resistor (10K ohm) between the teensy pin and 5 volts.
 
@@ -1304,17 +916,5 @@ Edited up to
 
 2019-09-28 15:16 = The servo with the big pot is a special case. They used a 10-turn pot so the servo actually has a full 10 turns instead of a single turn.
 
-2019-09-28 15:23 = If you order from Ali Express, let me know how it works out. I am comfortable ordering form eBay or Amazon using PayPal. I didn't want to give someone in China my credit card number.
 
-2019-09-29 15:30 = has joined #lawntractor
-
-2019-09-29 20:57 = has joined #lawntractor
-
-2019-09-30 11:07 = Any thoughts on why I would get these errors if cmd_vel is not being published, but when cmd_vel is being published these errors go away. `Serial Port read returned short (expected -257 bytes, received 0 instead).` `Serial Port read failure:` `Packet Failed : Failed to read msg data` `msg len is 2` `wrong checksum for msg length, length 2` `chk is 255` `wrong checksum for topic id and msg` `wrong checksum for topic id and msg` `Serial Port read returned short (expected -257 bytes, received 0 instead).` `Serial Port read failure:` `Packet Failed : Failed to read msg data` `msg len is 2` link to code: <https://drive.google.com/open?id=1opQt8Hb2qYmgbzzFt0_uME1I7z8jo_ak>
-
-2019-09-30 15:49 = Looks to me like it is just a warning (or reminder) that you said to expect cmd/vel messages and it isn't receiving any. Does it crash? Or just clutter up the screen? If it is not crashing then I would just ignore it.
-
-2019-09-30 15:59 = Another reminder. Remember to add a timeout for cmd_vel. If you are not receiving messages you want your transmission to return to zero speed setting. You may want to be able to override that for testing/debugging. But it should always be active in normal operation.
-
-2019-10-01 23:00 = The serial port read messages are warnings. The others are listed as INFO. The process does not crash so I guess I will simply ignore it. I do send neutral PWM values if no valid cmd-vel messages after the failsafe interval of 1/2 second.
-<p>Converted from archives using a version of slack2html modified to include files such as images and then from html to wiki markdown using https://foliovision.com/seo-tools/pandoc-online
+<p>Converted from archives using a version of slack2html modified to include files such as images and then from html to wiki markdown using https://foliovision.com/seo-tools/pandoc-online and then edited.
