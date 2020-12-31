@@ -13,13 +13,20 @@ Meeting notes and links from the 2018-2019 archive at https://github.com/ros-agr
 2018-07-20 16:24 = @ Just click on the link I just posted.
 
 
-2018-07-28 00:48 = This week's lawn tractor meeting: <https://youtu.be/QATsxkvG40s> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1> 00:09:21 Matt Droter : <https://github.com/MrYsLab/PyMata> 00:25:31 Matt Droter : hydro-gear ea50 part number 1810-1001 <https://www.ebay.com/p/Transaxle-1810-1001-Smartec-Ea50-Hydro-Gear-OEM-for-Pump/673579756> 00:35:39 Matt Droter : Ubiquity Robotics Virtual Machine <https://downloads.ubiquityrobotics.com/>
+2018-07-28 00:48 = This week's lawn tractor meeting: <https://youtu.be/QATsxkvG40s> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1> 
+* 00:09:21 Matt Droter : <https://github.com/MrYsLab/PyMata> 
+* 00:25:31 Matt Droter : hydro-gear ea50 part number 1810-1001 <https://www.ebay.com/p/Transaxle-1810-1001-Smartec-Ea50-Hydro-Gear-OEM-for-Pump/673579756> 
+* 00:35:39 Matt Droter : Ubiquity Robotics Virtual Machine <https://downloads.ubiquityrobotics.com/>
 
 
 2018-08-04 18:14 = This week's lawn tractor meeting: <https://youtu.be/upd3kKCZNWk> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1>
 
 
-2018-08-10 19:32 = This week's lawn tractor meeting: <https://youtu.be/6uUkdlqtDpg> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1> 00:03:26 Jeff Sampson: Opto isolator board: <https://www.sparkfun.com/products/9118> 00:12:42 Matt Droter : <https://docs.google.com/spreadsheets/d/1JES0CGYjiFmQXKdtgvr0XBUH5w0qMadhWtDpELFurbQ/edit#gid=1880933376> 00:33:27 Matt Droter : Virtual machine with ROS and Turtlebot <https://downloads.ubiquityrobotics.com/> 00:43:55 Jeff Sampson: This page has a link to schematic for SParkfun opto-isolator board: <https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-09118/1568-1279-ND/5762429> 01:03:32 Sohin Shah: <https://www.thingiverse.com/thing:1979816>
+2018-08-10 19:32 = This week's lawn tractor meeting: <https://youtu.be/6uUkdlqtDpg> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1> 
+00:03:26 Jeff Sampson: Opto isolator board: <https://www.sparkfun.com/products/9118> 00:12:42 Matt Droter : <https://docs.google.com/spreadsheets/d/1JES0CGYjiFmQXKdtgvr0XBUH5w0qMadhWtDpELFurbQ/edit#gid=1880933376> 
+00:33:27 Matt Droter : Virtual machine with ROS and Turtlebot <https://downloads.ubiquityrobotics.com/> 
+00:43:55 Jeff Sampson: This page has a link to schematic for SParkfun opto-isolator board: <https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-09118/1568-1279-ND/5762429> 
+01:03:32 Sohin Shah: <https://www.thingiverse.com/thing:1979816>
 
 
 2018-08-17 19:56 = This week's lawn tractor meeting: <https://youtu.be/worz5Pvq6IA> You can view previous meetings on the youtube playlist: <https://www.youtube.com/watch?v=pfBVL7-ACHE&list=PL1VB67GrqH6yzzBiTXEttdoY954G64nuc&index=1> 00:13:59 Matt Droter : Steer angle sensor installation: <https://www.youtube.com/watch?v=txrqMuz_Amk> 00:40:48 Matt Droter : <https://www.amazon.com/gp/product/B01J5KZU8M/ref=oh_aui_detailpage_o00_s01?ie=UTF8&psc=1> 00:46:29 Jeff Sampson: <https://www.youtube.com/watch?v=cmOplaq8cHc> 00:58:08 Jeff Sampson: csgshop m8t - <https://www.csgshop.com/product.php?id_product=205> 01:02:41 Jeff Sampson: <https://www.u-blox.com/en/product/c94-m8p>
