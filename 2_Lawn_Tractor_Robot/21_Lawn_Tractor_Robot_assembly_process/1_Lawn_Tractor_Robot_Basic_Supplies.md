@@ -1,10 +1,10 @@
 This is a list of the goods and tools that are needed to carry out the work with their corresponding links to buy them.
 
-- [x] One human; but preferably two or more.
+-   [x] One human; but preferably two or more.
 
     ![Humans](https://i.imgur.com/hOJqe0z.png)
 
-- [x] One Poulan Pro Motor B&s 19.5hp 46
+-   [x] One Poulan Pro Motor B&s 19.5hp 46
 
     ![Tractor](99_Media/images/assets/Products/tractor0.jpeg)
 
@@ -12,27 +12,29 @@ This is a list of the goods and tools that are needed to carry out the work with
 
     ![Tractor](99_Media/images/assets/Products/tractor2.jpg)
 
--   [x] Dirección Cremallera Toyota Etios.
+-   [x] One Steering wheel motor Toyota Etios.
 
     ![Dirección](99_Media/images/assets/Products/Direccion1.jpg)
 
--   [x] Placa Cytron.
+-   [x] One Cytron Board
 
-    ![Cytron](99_Media/images/assets/Products/Productos/3.jpeg)
+    ![Cytron](99_Media/images/assets/Products/3.jpeg)
 
--   [x] Corta corriente.
+    ![Cytron](99_Media/images/assets/Products/3a.jpeg)
+
+-   [x] One General estop
 
     ![Corta corriente](99_Media/images/assets/Products/1a.jpeg)
 
--   [x] Fusiblera.
+-   [x] One Fuse Box
 
     ![Fusiblera](99_Media/images/assets/Products/2.jpg)
 
--   [x] Brazo Actuador.
+-   [x] One Actuator.
 
     ![Algo](99_Media/images/assets/Products/4.jpg)
 
--   [x] Sensor Velocidad.
+-   [x] Speed sensor.
 
     ![Sensor](99_Media/images/assets/Products/5.jpeg)
 
@@ -67,10 +69,11 @@ This is a list of the goods and tools that are needed to carry out the work with
 -   [x] Engranaje 30 dientes. !
 
     [Engranaje 30 dientes](<>)
+
 -   [x] Cable.
 
     ![Cable](<>)
--   [x] Cinta.
+-   [x] Cinta. 
 
     ![Cinta](<>)
 
@@ -165,20 +168,10 @@ This is a list of the goods and tools that are needed to carry out the work with
 
 -   [x] Cable LAN (2). ![Cable LAN.](<>)
 
--   [x] [Modulo Relay rele de 8 canales con entrada TTL.](https://www.todomicro.com.ar/arduino/343-modulo-relay-rele-de-8-canales-con-entrada-ttl.html?gclid=Cj0KCQjw2K3rBRDiARIsAOFSW_5N2K0X5L8mf3gycOG5THODpTxv0K7IiOOMLqtr-pyNqEmrOlhy5yEaAlM6EALw_wcB) ![Modulo Relay.](<>)
+-   [x] [Relay board 8 channels.](https://www.todomicro.com.ar/arduino/343-modulo-relay-rele-de-8-canales-con-entrada-ttl.html?gclid=Cj0KCQjw2K3rBRDiARIsAOFSW_5N2K0X5L8mf3gycOG5THODpTxv0K7IiOOMLqtr-pyNqEmrOlhy5yEaAlM6EALw_wcB) ![Modulo Relay.](<>)
 
 -   [x] [Tacos / Caballetes](https://articulo.mercadolibre.com.ar/MLA-759446631-par-caballete-tripode-plegable-reforzado-auto-camioneta-2-ton-iael-cr-011-_JM?quantity=1#position=18&type=item&tracking_id=f7cd58c3-af5d-40ba-97e6-6c3e8807c58c) ![Tacos.](<>) o [banco de trabajo.](https://articulo.mercadolibre.com.ar/MLA-703632909-elevador-de-moto-450kg-lusqtoff-lq01108-_JM#reco_item_pos=4&reco_backend=machinalis-v2p&reco_backend_type=low_level&reco_client=vip-v2p&reco_id=2dbe02b2-8a94-4b4d-b748-426eae1cd010) ![Banco de trabajo.](<>)
 
 -   [x] [Protoboard.](https://articulo.mercadolibre.com.ar/MLA-765126070-kit-base-experim-proto-400-pts-para-raspberry-pi-2-3-emakers-_JM?quantity=1#position=1&type=item&tracking_id=27e5c41d-28db-4950-89de-bec9daa10fef). ![Protoboard.](<>)
 
 -   [x] [Placa De Cobre Islas Perforadas 10x5cm Diseño De Circuitos](https://articulo.mercadolibre.com.ar/MLA-606431683-placa-de-cobre-islas-perforadas-10x5cm-diseno-de-circuitos-_JM?quantity=1#reco_item_pos=0&reco_backend=machinalis-seller-items&reco_backend_type=low_level&reco_client=vip-seller_items-above&reco_id=61df12ca-3a59-49b1-9288-5be403e9ad05). ![Placa.](<>)
-
--   [x] . ![.](<>)
-
--   [x] . ![.](<>)
-
--   [x] . ![.](<>)
-
--   [x] . ![.](<>)
-
--   [x] . ![.](<>)
