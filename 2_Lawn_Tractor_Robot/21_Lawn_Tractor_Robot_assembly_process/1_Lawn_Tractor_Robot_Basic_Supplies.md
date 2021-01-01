@@ -1,5 +1,7 @@
 This is a list of the goods and tools that are needed to carry out the work with their corresponding links to buy them.
 
+### Supplies
+
 -   [x] One human; but preferably two or more.
 
     ![Humans](https://i.imgur.com/hOJqe0z.png)
@@ -62,10 +64,6 @@ This is a list of the goods and tools that are needed to carry out the work with
 
     ![Tensy](99_Media/images/assets/Products/Tensy.jpg)
 
--   [x] Potenciometro (1).
-
-    ![Potenciometro](<>)
-
 -   [x] Engranaje 30 dientes. !
 
     [Engranaje 30 dientes](<>)
@@ -73,15 +71,10 @@ This is a list of the goods and tools that are needed to carry out the work with
 -   [x] Cable.
 
     ![Cable](<>)
+
 -   [x] Cinta. 
 
     ![Cinta](<>)
-
--   [x] Soldadora.
-
-    ![Cable](<>)
-
--   [x] Estaño.
 
     ![Cable](<>)
 
@@ -94,6 +87,48 @@ This is a list of the goods and tools that are needed to carry out the work with
 -   [x] Diodos.
 
     ![Diodos](<>)
+
+-   [x] Tornillos. ![Cable](<>)
+
+-   [x] Arandelas. ![Cable](<>)
+
+-   [x] Tuercas blocantes. ![Cable](<>)
+
+-   [x] Varilla roscada de x. ![Varilla roscada.](<>)
+
+-   [x] Varilla roscada de x. ![Varilla roscada.](<>)
+
+-   [x] Piski Duo Evaluation KIT. ![Piski Duo Evaluation KIT.](<>)
+
+-   [x] Fire extinguisher. We will be working with fuel and electricity. There are always mistakes and things that can go wrong.
+
+    ![fire extinguisher.](<>)
+
+-   [x] Raspberry Pi 3b. ![Raspberry Pi 3b.](<>)
+
+-   [x] Cable Micro USB (2). ![Cable Micro USB.](<>)
+
+-   [x] Tarjeta MicroSD Clase 10 de 32 GB. ![MicroSD.](<>)
+
+-   [x] Cable LAN (2). ![Cable LAN.](<>)
+
+-   [x] Terminal block. Cables can be a mess, this will help.
+
+-   [ ] On Off Switch. For turning on and off all the electronics.
+
+### Tools
+
+-   [x] Trípode (compatible Nikon). ![Trípode.](<>)
+
+-   [x] Soldadora.
+
+    ![Cable](<>)
+
+-   [x] Estaño.
+
+-   [x] Potenciometro (1).
+
+    ![Potenciometro](<>)
 
 -   [x] Destornillador paleta mediano.
 
@@ -128,20 +163,6 @@ This is a list of the goods and tools that are needed to carry out the work with
 
 -   [x] Mecha. ![Mecha](<>)
 
--   [x] Tornillos. ![Cable](<>)
-
--   [x] Arandelas. ![Cable](<>)
-
--   [x] Tuercas blocantes. ![Cable](<>)
-
--   [x] Varilla roscada de x. ![Varilla roscada.](<>)
-
--   [x] Varilla roscada de x. ![Varilla roscada.](<>)
-
--   [x] Piski Duo Evaluation KIT. ![Piski Duo Evaluation KIT.](<>)
-
--   [x] Trípode (compatible Nikon). ![Trípode.](<>)
-
 -   [x] Bateria 12v de gel. ![Bateria 12v de gel.](<>)
 
 -   [x] Cargador de Bateria. ![Cargador de Bateria.](<>)
@@ -158,20 +179,4 @@ This is a list of the goods and tools that are needed to carry out the work with
 
 -   [x] Pinza Grimpeadora. ![Pinza Grimpeadora.](<>)
 
--   [x] Matafuegos. ![Matafuegos.](<>)
-
--   [x] Raspberry Pi 3b. ![Raspberry Pi 3b.](<>)
-
--   [x] Cable Micro USB (2). ![Cable Micro USB.](<>)
-
--   [x] Tarjeta MicroSD Clase 10 de 32 GB. ![MicroSD.](<>)
-
--   [x] Cable LAN (2). ![Cable LAN.](<>)
-
--   [x] [Relay board 8 channels.](https://www.todomicro.com.ar/arduino/343-modulo-relay-rele-de-8-canales-con-entrada-ttl.html?gclid=Cj0KCQjw2K3rBRDiARIsAOFSW_5N2K0X5L8mf3gycOG5THODpTxv0K7IiOOMLqtr-pyNqEmrOlhy5yEaAlM6EALw_wcB) ![Modulo Relay.](<>)
-
 -   [x] [Tacos / Caballetes](https://articulo.mercadolibre.com.ar/MLA-759446631-par-caballete-tripode-plegable-reforzado-auto-camioneta-2-ton-iael-cr-011-_JM?quantity=1#position=18&type=item&tracking_id=f7cd58c3-af5d-40ba-97e6-6c3e8807c58c) ![Tacos.](<>) o [banco de trabajo.](https://articulo.mercadolibre.com.ar/MLA-703632909-elevador-de-moto-450kg-lusqtoff-lq01108-_JM#reco_item_pos=4&reco_backend=machinalis-v2p&reco_backend_type=low_level&reco_client=vip-v2p&reco_id=2dbe02b2-8a94-4b4d-b748-426eae1cd010) ![Banco de trabajo.](<>)
-
--   [x] [Protoboard.](https://articulo.mercadolibre.com.ar/MLA-765126070-kit-base-experim-proto-400-pts-para-raspberry-pi-2-3-emakers-_JM?quantity=1#position=1&type=item&tracking_id=27e5c41d-28db-4950-89de-bec9daa10fef). ![Protoboard.](<>)
-
--   [x] [Placa De Cobre Islas Perforadas 10x5cm Diseño De Circuitos](https://articulo.mercadolibre.com.ar/MLA-606431683-placa-de-cobre-islas-perforadas-10x5cm-diseno-de-circuitos-_JM?quantity=1#reco_item_pos=0&reco_backend=machinalis-seller-items&reco_backend_type=low_level&reco_client=vip-seller_items-above&reco_id=61df12ca-3a59-49b1-9288-5be403e9ad05). ![Placa.](<>)
