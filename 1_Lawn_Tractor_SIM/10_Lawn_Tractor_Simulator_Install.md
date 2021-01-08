@@ -4,7 +4,7 @@ It can be implemented in several ways; but in this document we will address two 
 
 - Local installation. A complete system installation
 - Docker installation.
-    - [Tractor SIM](). An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
+    - [Tractor SIM](10_Lawn_Tractor_Simulator_Install#docker-tractor-sim). An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
     - [Lawn Tractor](10_Lawn_Tractor_Simulator_Install#docker-lawn-tractor).  An implementation of ROS + Rviz + [**move_base_flex**](https://wiki.ros.org/move_base_flex) and many other software packages, that is more advance than the previos one.
 
 Seen from my point of view, which is someone with basic knowledge, on several occasions I have run into problems with package installations and libraries, mainly due to the python system with ROS. Let us remember that ROS-1 works with python2 and currently a system in use and abuse, it frequently runs everything in python3 which makes things break, as for example with pip. Docker gives us the opportunity to encapsulate everything in a virtualization of very low demand of requirements and to maintain the two ends in good health. It also offers an interesting way for w10 users through the new ubuntu system console that is installed from the microsoft application store. As we see there are several ways of looking at the same isues, the good news is that we have options and we can choose what we want, so let's get to things ...
@@ -75,7 +75,7 @@ and to load the simulator itself, you must execute:
 If you are unfamiliar with Docker, it is suggested you learn the basics from a source such as - https://docker-curriculum.com
  To use the docker instance in the future please check out the wiki: https://github.com/ros-agriculture/tractor_sim/wiki
 
-### Docker Lawn Tractor
+#### Docker Lawn Tractor
 
 Follow this steps for getting your docker container working.
 
@@ -108,6 +108,8 @@ If you are unfamiliar with Docker, it is suggested you learn the basics from a s
  To use the docker instance in the future please check out the wiki: https://github.com/ros-agriculture/tractor_sim/wiki
 
 #### Docker W10 install
+
+**Pending doc**
 
 ### Cloud Based Simulation
 [Here](https://www.loom.com/share/c9868920819a466d827d522a2aa76c8e) you vill find a tutorial on running the lawn tractor simulator at [The Construct page](https://www.theconstructsim.com/) and using the [ROS Development Studio](https://www.theconstructsim.com/rds-ros-development-studio/?utm_source=youtube&utm_medium=ros_q_a_150). The ROSJect file with simulator already [here](http://www.rosject.io/l/8e95478/).
