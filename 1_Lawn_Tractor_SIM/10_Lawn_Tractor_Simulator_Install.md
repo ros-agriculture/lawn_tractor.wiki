@@ -1,7 +1,7 @@
-## Simulator
-The objective of the simulator is that you can practice ROS in an appropriate environment and acquire the necessary skills to evolve into the physical product.
+## Installing
 
-r-viz is a 3D visualizer for the Robot Operating System (ROS) framework, you can find more information about [rviz in the ROS wiki](http://wiki.ros.org/rviz). It can be implemented in your system in several ways; but in this document we will address two:
+It can be implemented in several ways; but in this document we will address two main ways:
+
 - Local installation. A complete system installation
 - Docker installation.
     - Tractor SIM. An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
@@ -40,6 +40,7 @@ If you don't have a Ubuntu 16.04 computer running ROS Kinetic. [This script](htt
 
 
 ### Docker installation
+Two main containers are used: **Docker Tractor SIM** and **Docker Lawn Tractor**; but for more up-to-date information it is advisable to check [ros-a page at docker hub](https://hub.docker.com/u/rosagriculture). Also maybe usefull install [portainer](https://www.portainer.io/) to better manage docker, some of us find it very useful. So...
 
 #### Docker Tractor SIM
 An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
