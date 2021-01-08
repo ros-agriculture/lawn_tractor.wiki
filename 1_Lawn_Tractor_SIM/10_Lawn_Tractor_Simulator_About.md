@@ -5,9 +5,9 @@ r-viz is a 3D visualizer for the Robot Operating System (ROS) framework, you can
 
 ### Index
 
-1. [Install](10_Lawn_Tractor_Simulator_Install.md)
+1. [Install](10_Lawn_Tractor_Simulator_Install)
 2. How to use.
 3. Tutorials.
-    1. [GPS](11_Lawn_Tractor_SIM_GPS.md).
+    1. [GPS](11_Lawn_Tractor_SIM_GPS).
     2. [GPS Goal](11_Lawn_Tractor_SIM_GPS).
     3. Maps.
