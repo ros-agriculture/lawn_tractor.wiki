@@ -4,8 +4,8 @@ It can be implemented in several ways; but in this document we will address two 
 
 - Local installation. A complete system installation
 - Docker installation.
-    - Tractor SIM. An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
-    - Lawn Tractor.  An implementation of ROS + Rviz + [**move_base_flex**](https://wiki.ros.org/move_base_flex) and many other software packages, that is more advance than the previos one.
+    - [Tractor SIM](). An implementation of lubuntu + ROS + Rviz + [**move_base**](http://wiki.ros.org/move_base) and many other software packages, that you can access throu your browser over vnc.
+    - [Lawn Tractor](10_Lawn_Tractor_Simulator_Install#docker-lawn-tractor).  An implementation of ROS + Rviz + [**move_base_flex**](https://wiki.ros.org/move_base_flex) and many other software packages, that is more advance than the previos one.
 
 Seen from my point of view, which is someone with basic knowledge, on several occasions I have run into problems with package installations and libraries, mainly due to the python system with ROS. Let us remember that ROS-1 works with python2 and currently a system in use and abuse, it frequently runs everything in python3 which makes things break, as for example with pip. Docker gives us the opportunity to encapsulate everything in a virtualization of very low demand of requirements and to maintain the two ends in good health. It also offers an interesting way for w10 users through the new ubuntu system console that is installed from the microsoft application store. As we see there are several ways of looking at the same isues, the good news is that we have options and we can choose what we want, so let's get to things ...
 to install the set you have the following options: local installation, docker linux, docker w10 and virtual server in the cloud.. so..
