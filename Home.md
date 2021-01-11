@@ -1,4 +1,8 @@
-Welcome to the ros_lawn_tractor wiki! We are very happy that you are here and we hope that you will join our community, please [**check out these links**](https://github.com/ros-agriculture/lawn_tractor/wiki/links), where you can find much more information.. The main objective of this wiki is to organize the information that we have been collecting in a group and individual way and that it is useful to apply to your project.
+Welcome to the ros_lawn_tractor wiki! We are very happy that you are here and we hope that you will join our community, please [**check out these links**](https://github.com/ros-agriculture/lawn_tractor/wiki/links), where you can find much more information. Working with robots involves risks, so we ask you to read [this doc](https://github.com/ros-agriculture/lawn_tractor/files/5792774/lawn_tractor_safety.pdf) and this [other doc](https://github.com/ros-agriculture/lawn_tractor/discussions/38) before starting.
+
+
+### Goals
+The main objective of this wiki is to organize the information that we have been collecting in a group and individual way and that it is useful to apply to your project.
 
 In order to sort the topics a little, we have made a brief content index.
 
@@ -10,7 +14,7 @@ In order to sort the topics a little, we have made a brief content index.
 
 #### Recommendations
 
-Many of the things that you are going to do or trigger can be dangerous for others as well as for you, for this we recommend that you take the corresponding security measures and read the ethical presets that concern the project and its parts. Also the order in which the links are displayed in the document is not random. We strongly recommend that you read the safety recommendations and familiarize yourself with the simulator initially before embarking on building the robot in physical form.
+Again we remind you that many of the things that you are going to do or trigger can be dangerous for others as well as for you, for this we recommend that you take the corresponding security measures and read the ethical presets that concern the project and its parts. Also the order in which the links are displayed in the document is not random. We strongly recommend that you read the safety recommendations and familiarize yourself with the simulator initially before embarking on building the robot in physical form.
 
 #### About this wiki
 Although we find it advantageous to be able to unify the repository with the wiki, the limitations of this technology within the github platform are known. We recommend that you use the page's search engine when you have any questions, because it is possible that the content you are looking for is lost or with a broken link.
